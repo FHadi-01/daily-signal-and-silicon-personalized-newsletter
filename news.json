@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T08:28:40.664Z",
+  "generatedAt": "2026-12-22T08:41:16.256Z",
   "stories": [
     {
       "topic": "GitHub watch",
@@ -14,7 +14,8 @@
         "models",
         "local"
       ],
-      "sourceType": "github"
+      "sourceType": "github",
+      "publishedAt": "2026-12-22T08:39:10.000Z"
     },
     {
       "topic": "GitHub watch",
@@ -28,7 +29,8 @@
         "github",
         "laptop"
       ],
-      "sourceType": "github"
+      "sourceType": "github",
+      "publishedAt": "2026-12-22T05:50:45.000Z"
     },
     {
       "topic": "Laptop & GPU",
@@ -41,7 +43,8 @@
       "categories": [
         "laptop"
       ],
-      "sourceType": "outlet"
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T23:05:26.000Z"
     },
     {
       "topic": "Windows & tools",
@@ -54,7 +57,8 @@
       "categories": [
         "windows"
       ],
-      "sourceType": "outlet"
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T21:55:48.000Z"
     },
     {
       "topic": "AI models",
@@ -68,7 +72,8 @@
         "models",
         "laptop"
       ],
-      "sourceType": "outlet"
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T21:42:20.000Z"
     },
     {
       "topic": "AI models",
@@ -81,7 +86,8 @@
       "categories": [
         "models"
       ],
-      "sourceType": "outlet"
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T21:35:40.000Z"
     },
     {
       "topic": "AI models",
@@ -94,7 +100,8 @@
       "categories": [
         "models"
       ],
-      "sourceType": "outlet"
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T21:18:51.000Z"
     },
     {
       "topic": "AI models",
@@ -107,7 +114,8 @@
       "categories": [
         "models"
       ],
-      "sourceType": "outlet"
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T20:00:00.000Z"
     },
     {
       "topic": "AI models",
@@ -120,7 +128,8 @@
       "categories": [
         "models"
       ],
-      "sourceType": "outlet"
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T19:30:00.000Z"
     },
     {
       "topic": "AI models",
@@ -134,7 +143,8 @@
         "models",
         "laptop"
       ],
-      "sourceType": "outlet"
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T19:22:25.000Z"
     },
     {
       "topic": "AI models",
@@ -147,7 +157,8 @@
       "categories": [
         "models"
       ],
-      "sourceType": "outlet"
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "topic": "AI models",
@@ -160,7 +171,178 @@
       "categories": [
         "models"
       ],
-      "sourceType": "outlet"
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T18:05:35.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "TechCrunch",
+      "date": "Dec 21, 2026",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T17:42:29.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "The Register",
+      "date": "Dec 21, 2026",
+      "title": "In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search",
+      "summary": "Microsoft's experimental Search can now calculate, convert units, launch VPNs, and more",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T17:33:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "Tom’s Hardware",
+      "date": "Dec 21, 2026",
+      "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly",
+      "summary": "OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model.",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T17:02:09.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 21, 2026",
+      "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi",
+      "summary": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T16:30:00.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "The Verge",
+      "date": "Dec 21, 2026",
+      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable…",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T15:45:26.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "The Register",
+      "date": "Dec 21, 2026",
+      "title": "Failed December update install? Microsoft suggests the nuclear option: reinstall Windows",
+      "summary": "The last resort if all else fails to cure your 99% hang. Sounds familiar...",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T15:39:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "Tom’s Hardware",
+      "date": "Dec 21, 2026",
+      "title": "Indie dev quits game development after $11 ChatGPT clone copies half-decade labor of love in 20 minutes",
+      "summary": "Indie Developer decides to throw in the towel after a vibe coding enthusiast ripped off and shared a clone of the game they had spent five years developing and refining.",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T15:17:49.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "Tom’s Hardware",
+      "date": "Dec 21, 2026",
+      "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD",
+      "summary": "Magnitude runs a 249GB DeepSeek V4.1 Flash on an RTX 3060 with 12GB of VRAM and 32GB of RAM by reading most of it from an SSD.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
+      "categories": [
+        "models",
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T15:10:00.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "Windows Central",
+      "date": "Dec 21, 2026",
+      "title": "Sign in to Copilot by December 31 to keep your old chats",
+      "summary": "Microsoft's unified Copilot experience is moving ahead, and if you use Copilot with a personal account, you'll want to check out whether or not your old data is being migrated before the December 31 deadline.",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.windowscentral.com/artificial-intelligence/microsoft-copilot/december-31-deadline-new-copilot-eligible-content",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T15:01:05.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 21, 2026",
+      "title": "AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs",
+      "summary": "AMD’s Adrenalin 26.12.1 driver reportedly makes hardware-accelerated video stutter and loop on Radeon RX 7000 and some RX 6000 cards.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T14:40:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "TechCrunch",
+      "date": "Dec 21, 2026",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T14:34:10.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 21, 2026",
+      "title": "Beyond GPUs in the Zettascale Era — AI-assisted software, CPUs, and specialized accelerators challenge Nvidia's dominance",
+      "summary": "As CPUs get AI-specific accelerators, custom accelerators are gaining market share, and AI-assisted programming eases migration to different architectures, can positions of traditional AI and HPC GPUs weaken?",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/beyond-gpus-in-the-zettascale-era-ai-assisted-software-cpus-and-specialized-accelerators-challenge-nvidias-dominance",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T14:05:00.000Z"
     }
   ]
 }
+
