@@ -164,6 +164,7 @@ function normalizeStory(item) {
     url: item.url,
     categories,
     sourceType: item.sourceType,
+    publishedAt: Number.isNaN(date.valueOf()) ? null : date.toISOString(),
     timestamp: Number.isNaN(date.valueOf()) ? 0 : date.valueOf(),
   };
 }
@@ -193,7 +194,7 @@ for (const item of candidates) {
 }
 
 const seed = await readSeed();
-const stories = unique.length >= 4 ? unique.slice(0, 12) : seed.stories;
+const stories = unique.length >= 4 ? unique.slice(0, 24) : seed.stories;
 const payload = {
   generatedAt: now.toISOString(),
   stories: stories.map(({ timestamp, ...story }) => story),
