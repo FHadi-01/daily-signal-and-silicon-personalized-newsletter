@@ -1,0 +1,72 @@
+:root {
+  --paper: #f8f7f3;
+  --ink: #171717;
+  --muted: #77736c;
+  --line: #d8d4cc;
+  --accent: #b42318;
+  --serif: Georgia, 'Times New Roman', serif;
+  --sans: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); }
+a { color: inherit; }
+button { font: inherit; cursor: pointer; }
+
+.site-wrap { max-width: 980px; margin: 0 auto; padding: 0 28px 44px; }
+.masthead { border-bottom: 2px solid var(--ink); padding-top: 17px; }
+.topline, .header-meta, .feed-heading, .news-meta, .feed-footer { display: flex; align-items: center; justify-content: space-between; }
+.topline { color: var(--muted); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+.brand-row { display: grid; grid-template-columns: minmax(0, 1fr) 310px; gap: 40px; align-items: end; padding: 44px 0 32px; }
+.brand-kicker { display: block; font: 22px/1 var(--serif); margin-bottom: 2px; }
+h1, h2 { font-family: var(--serif); font-weight: 700; letter-spacing: -.035em; }
+h1 { font-size: clamp(48px, 8.3vw, 91px); line-height: .95; margin: 0; }
+.header-summary { color: #3e3b36; font: 20px/1.38 var(--serif); margin: 0; }
+.header-meta { border-top: 1px solid var(--line); padding: 11px 0 13px; color: var(--muted); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+.topic-nav { display: flex; gap: 24px; overflow-x: auto; border-bottom: 1px solid var(--ink); padding: 13px 0; }
+.topic-button { border: 0; background: transparent; color: var(--muted); font-size: 13px; font-weight: 700; padding: 2px 0; white-space: nowrap; }
+.topic-button:hover, .topic-button.active { color: var(--ink); }
+.topic-button.active { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 7px; }
+
+.feed-heading { border-bottom: 1px solid var(--ink); padding: 26px 0 11px; font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.feed-heading span:last-child { color: var(--muted); font-weight: 600; }
+.news-feed { border-bottom: 1px solid var(--ink); }
+.news-item { display: grid; grid-template-columns: 46px minmax(0, 1fr) 70px; gap: 18px; padding: 25px 0 27px; border-bottom: 1px solid var(--line); }
+.news-item:last-child { border-bottom: 0; }
+.news-number { color: var(--accent); font: 700 14px/1 var(--serif); padding-top: 3px; }
+.news-body { min-width: 0; }
+.news-meta { justify-content: flex-start; gap: 12px; color: var(--muted); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; }
+.topic-label { color: var(--accent); font-weight: 800; }
+.news-body h2 { font-size: clamp(25px, 3vw, 34px); line-height: 1.03; margin: 10px 0 9px; }
+.news-body h2 a { text-decoration: none; }
+.news-body h2 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.news-body p { color: #45423d; font: 16px/1.48 var(--serif); margin: 0; max-width: 720px; }
+.relevance { display: flex; gap: 10px; align-items: baseline; margin-top: 13px; color: var(--muted); font-size: 12px; line-height: 1.4; }
+.relevance strong { color: var(--ink); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+.source-link { align-self: end; color: var(--accent); font-size: 11px; font-weight: 800; text-decoration: none; text-align: right; white-space: nowrap; }
+.source-link:hover { text-decoration: underline; }
+.feed-footer { color: var(--muted); font-size: 11px; line-height: 1.4; padding-top: 15px; }
+.news-item.is-hidden { display: none; }
+
+@media (max-width: 680px) {
+  .site-wrap { padding: 0 17px 30px; }
+  .topline, .header-meta { font-size: 9px; }
+  .brand-row { display: block; padding: 34px 0 25px; }
+  h1 { font-size: 54px; line-height: .95; }
+  .header-summary { font-size: 18px; margin-top: 19px; }
+  .header-meta { gap: 15px; align-items: flex-start; }
+  .header-meta span:last-child { text-align: right; }
+  .topic-nav { gap: 20px; }
+  .news-item { grid-template-columns: 30px minmax(0, 1fr); gap: 11px; padding: 22px 0 24px; }
+  .source-link { grid-column: 2; justify-self: start; margin-top: 3px; }
+  .news-meta { display: block; line-height: 1.65; }
+  .news-meta .topic-label { display: inline-block; margin-right: 7px; }
+  .news-body h2 { font-size: 27px; }
+  .news-body p { font-size: 16px; }
+  .relevance { display: block; }
+  .relevance strong { display: block; margin-bottom: 3px; }
+  .feed-footer { display: block; }
+  .feed-footer span { display: block; margin-bottom: 6px; }
+}
+
