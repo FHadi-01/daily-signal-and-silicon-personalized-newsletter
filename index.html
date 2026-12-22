@@ -37,6 +37,22 @@
         <button class="topic-button" data-filter="github">GitHub watch</button>
       </nav>
 
+      <section class="recommendation-panel" aria-labelledby="recommendations-title">
+        <div class="recommendation-heading">
+          <div>
+            <span class="section-kicker">Personalized picks</span>
+            <h2 id="recommendations-title">Recommended for you</h2>
+          </div>
+          <div class="recommendation-actions">
+            <p id="recommendation-note">Open a story to train your private reading profile.</p>
+            <button id="clear-history" type="button">Clear history</button>
+          </div>
+        </div>
+        <div id="recommendation-list" class="recommendation-list" aria-live="polite">
+          <p class="recommendation-empty">Loading personalized picks…</p>
+        </div>
+      </section>
+
       <main>
         <div class="feed-heading">
           <span>Latest verified coverage</span>
