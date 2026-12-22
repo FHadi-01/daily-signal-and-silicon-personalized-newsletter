@@ -9,6 +9,8 @@ const historyKey = 'daily-signal-silicon-reading-history-v1';
 const maxHistory = 40;
 let activeFilter = 'all';
 let allStories = [];
+let lastGeneratedAt = '';
+let feedRequestInFlight = false;
 
 function escapeHtml(value) {
   return String(value)
@@ -172,24 +174,30 @@ clearHistoryButton.addEventListener('click', () => {
 });
 
 async function loadLatestFeed() {
+  if (feedRequestInFlight) return;
+  feedRequestInFlight = true;
   try {
     const response = await fetch(`news.json?cacheBust=${Date.now()}`, { cache: 'no-store' });
     if (!response.ok) throw new Error(`news.json returned ${response.status}`);
     const payload = await response.json();
     if (!Array.isArray(payload.stories) || payload.stories.length === 0) throw new Error('No stories in news.json');
+    if (payload.generatedAt && payload.generatedAt === lastGeneratedAt) return;
+    lastGeneratedAt = payload.generatedAt || '';
     allStories = payload.stories.slice().sort((a, b) => storyTime(b) - storyTime(a));
     renderStories(allStories);
     applyFilter(activeFilter);
     renderRecommendations();
     const timestamp = payload.generatedAt ? new Date(payload.generatedAt) : null;
     const label = timestamp && !Number.isNaN(timestamp.valueOf())
-      ? `Updated automatically ${new Intl.DateTimeFormat('en-US', { timeZone: 'America/Toronto', dateStyle: 'medium', timeStyle: 'short' }).format(timestamp)} ET.`
+      ? `Updated automatically ${new Intl.DateTimeFormat('en-US', { timeZone: 'America/Toronto', dateStyle: 'medium', timeStyle: 'short' }).format(timestamp)} ET · checks every 5 minutes while open.`
       : 'Updated automatically from source-backed feeds.';
     updated.textContent = label;
   } catch (error) {
     updated.textContent = 'Showing the last verified edition; the next hourly refresh will retry.';
     recommendationList.innerHTML = '<p class="recommendation-empty">Recommendations will appear when the latest feed is available.</p>';
     console.warn('Could not load the latest feed; keeping the embedded verified edition.', error);
+  } finally {
+    feedRequestInFlight = false;
   }
 }
 
@@ -201,4 +209,10 @@ const today = new Intl.DateTimeFormat('en-US', {
 }).format(new Date());
 document.getElementById('edition-date').textContent = today;
 loadLatestFeed();
+window.setInterval(() => {
+  if (!document.hidden) loadLatestFeed();
+}, 5 * 60 * 1000);
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) loadLatestFeed();
+});
 
