@@ -29,6 +29,23 @@ h1 { font-size: clamp(48px, 8.3vw, 91px); line-height: .95; margin: 0; }
 .topic-button:hover, .topic-button.active { color: var(--ink); }
 .topic-button.active { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 7px; }
 
+.recommendation-panel { border-bottom: 1px solid var(--ink); padding: 24px 0 19px; }
+.recommendation-heading { display: flex; justify-content: space-between; gap: 28px; align-items: end; }
+.section-kicker { color: var(--accent); font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.recommendation-heading h2 { font-size: 28px; line-height: 1; margin: 7px 0 0; }
+.recommendation-actions { display: flex; gap: 16px; align-items: baseline; }
+.recommendation-actions p { color: var(--muted); font-size: 12px; margin: 0; text-align: right; }
+#clear-history { border: 0; border-bottom: 1px solid var(--line); background: transparent; color: var(--muted); font-size: 11px; padding: 0 0 2px; white-space: nowrap; }
+#clear-history:hover { border-color: var(--accent); color: var(--accent); }
+.recommendation-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; margin-top: 17px; }
+.recommendation-item { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 12px; border-top: 1px solid var(--line); padding: 13px 0 14px; }
+.recommendation-number { color: var(--accent); font: 700 13px/1 var(--serif); padding-top: 2px; }
+.recommendation-meta { color: var(--muted); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; }
+.recommendation-item h3 { font: 700 19px/1.08 var(--serif); letter-spacing: -.02em; margin: 5px 0 0; }
+.recommendation-item h3 a { text-decoration: none; }
+.recommendation-item h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.recommendation-empty { color: var(--muted); font: 16px/1.4 var(--serif); margin: 17px 0 2px; }
+
 .feed-heading { border-bottom: 1px solid var(--ink); padding: 26px 0 11px; font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
 .feed-heading span:last-child { color: var(--muted); font-weight: 600; }
 .news-feed { border-bottom: 1px solid var(--ink); }
@@ -58,6 +75,13 @@ h1 { font-size: clamp(48px, 8.3vw, 91px); line-height: .95; margin: 0; }
   .header-meta { gap: 15px; align-items: flex-start; }
   .header-meta span:last-child { text-align: right; }
   .topic-nav { gap: 20px; }
+  .recommendation-heading { display: block; }
+  .recommendation-heading h2 { font-size: 25px; }
+  .recommendation-actions { display: block; margin-top: 10px; }
+  .recommendation-actions p { text-align: left; }
+  #clear-history { margin-top: 9px; }
+  .recommendation-list { display: block; }
+  .recommendation-item h3 { font-size: 18px; }
   .news-item { grid-template-columns: 30px minmax(0, 1fr); gap: 11px; padding: 22px 0 24px; }
   .source-link { grid-column: 2; justify-self: start; margin-top: 3px; }
   .news-meta { display: block; line-height: 1.65; }
