@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:56:25.149Z",
+  "generatedAt": "2026-12-23T02:16:39.536Z",
   "stories": [
     {
       "topic": "GitHub watch",
@@ -15,7 +15,7 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-22T21:44:41.000Z"
+      "publishedAt": "2026-12-23T01:44:57.000Z"
     },
     {
       "topic": "AI models",
@@ -91,6 +91,34 @@
       "publishedAt": "2026-12-22T16:25:28.000Z"
     },
     {
+      "topic": "Windows & tools",
+      "source": "The Register",
+      "date": "Dec 22, 2026",
+      "title": "Microsoft summons the ghost of Windows XP to close out 2026",
+      "summary": "Bliss, bloom ... or just boom, as far as Windows is concerned",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-22T16:05:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "The Register",
+      "date": "Dec 22, 2026",
+      "title": "Why and how <span data-lab-italic_desktop=\"italic\" class=\"italic m-italic\">The Register</span> created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
+      "summary": "Meet Rambler Bench",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-22T15:00:00.000Z"
+    },
+    {
       "topic": "Laptop & GPU",
       "source": "Tom’s Hardware",
       "date": "Dec 22, 2026",
@@ -103,6 +131,20 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-22T14:42:21.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "The Register",
+      "date": "Dec 22, 2026",
+      "title": "Italy probes Google and Microsoft over moving subscription goalposts",
+      "summary": "Watchdog wonders whether punters are getting the AI and gaming goodies they paid for",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-22T14:16:13.000Z"
     },
     {
       "topic": "Laptop & GPU",
@@ -175,6 +217,48 @@
       "publishedAt": "2026-12-22T11:45:00.000Z"
     },
     {
+      "topic": "Windows & tools",
+      "source": "The Register",
+      "date": "Dec 22, 2026",
+      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-22T11:26:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "The Register",
+      "date": "Dec 22, 2026",
+      "title": "Open source is a big advantage for vuln detection, PostgreSQL core team member says",
+      "summary": "The 'more eyes on the code' idea is amplified with LLMs",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-22T10:34:00.000Z"
+    },
+    {
+      "topic": "Local AI",
+      "source": "The Register",
+      "date": "Dec 22, 2026",
+      "title": "The missing middle of AI infrastructure",
+      "summary": "PARTNER CONTENT: Enterprises have reasons to bring inference in-house. Finding somewhere to run it - and someone to look after it - is another matter.",
+      "relevance": "Worth checking for local-model work, but confirm quantization, VRAM, RAM, and runtime support for your laptop.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
+      "categories": [
+        "local"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-22T09:00:00.000Z"
+    },
+    {
       "topic": "GitHub watch",
       "source": "GitHub Releases",
       "date": "Dec 22, 2026",
@@ -219,6 +303,20 @@
     },
     {
       "topic": "AI models",
+      "source": "The Register",
+      "date": "Dec 21, 2026",
+      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+      "summary": "The model is the problem and the solution",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-21T21:18:51.000Z"
+    },
+    {
+      "topic": "AI models",
       "source": "Tom’s Hardware",
       "date": "Dec 21, 2026",
       "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'",
@@ -244,105 +342,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-21T19:30:00.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "TechCrunch",
-      "date": "Dec 21, 2026",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "relevance": "Compare the model size and runtime requirements with your 8 GB laptop GPU before downloading.",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-21T18:05:35.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "TechCrunch",
-      "date": "Dec 21, 2026",
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-21T17:42:29.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "Tom’s Hardware",
-      "date": "Dec 21, 2026",
-      "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly",
-      "summary": "OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model.",
-      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-21T17:02:09.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 21, 2026",
-      "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi",
-      "summary": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-21T16:30:00.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "Tom’s Hardware",
-      "date": "Dec 21, 2026",
-      "title": "Indie dev quits game development after $11 ChatGPT clone copies half-decade labor of love in 20 minutes",
-      "summary": "Indie Developer decides to throw in the towel after a vibe coding enthusiast ripped off and shared a clone of the game they had spent five years developing and refining.",
-      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-21T15:17:49.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "Tom’s Hardware",
-      "date": "Dec 21, 2026",
-      "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD",
-      "summary": "Magnitude runs a 249GB DeepSeek V4.1 Flash on an RTX 3060 with 12GB of VRAM and 32GB of RAM by reading most of it from an SSD.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
-      "categories": [
-        "models",
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-21T15:10:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "Windows Central",
-      "date": "Dec 21, 2026",
-      "title": "Sign in to Copilot by December 31 to keep your old chats",
-      "summary": "Microsoft's unified Copilot experience is moving ahead, and if you use Copilot with a personal account, you'll want to check out whether or not your old data is being migrated before the December 31 deadline.",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.windowscentral.com/artificial-intelligence/microsoft-copilot/december-31-deadline-new-copilot-eligible-content",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-21T15:01:05.000Z"
     }
   ]
 }
