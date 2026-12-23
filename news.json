@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T02:16:39.536Z",
+  "generatedAt": "2026-12-23T08:50:37.678Z",
   "stories": [
     {
       "topic": "GitHub watch",
       "source": "GitHub",
-      "date": "Dec 22, 2026",
+      "date": "Dec 23, 2026",
       "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
       "summary": "LLM inference in C/C++",
       "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
@@ -15,7 +15,22 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-23T01:44:57.000Z"
+      "publishedAt": "2026-12-23T08:49:12.000Z"
+    },
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub Releases",
+      "date": "Dec 23, 2026",
+      "title": "colonelpanic8/freefall released v0.16.0",
+      "summary": "## What's Changed * Report Skydive usage limits before the session startup timeout by @NN1985 in https://github.com/colonelpanic8/freefall/pull/108 * Dismiss one Windows annotation from the overlay by @moongomon in https://github.com/colonelpanic8/freefall/pull/100 * Fix black corners on the Windows control bar by @moongomon in…",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.16.0",
+      "categories": [
+        "github",
+        "windows"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-23T08:25:29.000Z"
     },
     {
       "topic": "AI models",
@@ -257,21 +272,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-22T09:00:00.000Z"
-    },
-    {
-      "topic": "GitHub watch",
-      "source": "GitHub Releases",
-      "date": "Dec 22, 2026",
-      "title": "colonelpanic8/freefall released v0.15.0",
-      "summary": "## What's Changed * Add an iOS mode driven through WebDriverAgent by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/86 * Show Skydive's drawings and replies in iOS mode by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/87 * Harden the iOS mirror window and text-only replies by @colonelpanic8 in…",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.15.0",
-      "categories": [
-        "github",
-        "laptop"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-22T05:50:45.000Z"
     },
     {
       "topic": "Windows & tools",
