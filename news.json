@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:50:37.678Z",
+  "generatedAt": "2026-12-23T16:35:48.701Z",
   "stories": [
     {
       "topic": "GitHub watch",
@@ -15,22 +15,218 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-23T08:49:12.000Z"
+      "publishedAt": "2026-12-23T16:13:01.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "The Verge",
+      "date": "Dec 23, 2026",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
+      "relevance": "Compare the model size and runtime requirements with your 8 GB laptop GPU before downloading.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T16:07:21.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "The Verge",
+      "date": "Dec 23, 2026",
+      "title": "Claude is refusing to do a ton of math now",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\"…",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T15:13:22.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 23, 2026",
+      "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+      "summary": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T15:00:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 23, 2026",
+      "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards too",
+      "summary": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T14:30:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "The Verge",
+      "date": "Dec 23, 2026",
+      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+      "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers: cheap-feeling, plastic notebooks with crappy screens and cut corners everywhere. […]",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+      "categories": [
+        "laptop",
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T13:30:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 23, 2026",
+      "title": "Latest SteamOS preview makes Nvidia GPUs workable at last — near-stable support comes with the caveat of an awkward installation process",
+      "summary": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds. It's a meaningful step toward the out-of-the-box Team Green support Valve promised earlier this year. There's just one catch: installing SteamOS on an Nvidia machine is an awkward and not entirely…",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T13:18:13.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "MIT Technology Review",
+      "date": "Dec 23, 2026",
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T13:10:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "The Verge",
+      "date": "Dec 23, 2026",
+      "title": "The year wearables got creepy",
+      "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding facial recognition to its smart glasses - and […]",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T13:00:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 23, 2026",
+      "title": "Save $456 on a new PC build with 32GB of memory with this bundle — DDR5-6000 RAM, AMD Ryzen 7 9800X3D and MSI MAG B850 Tomahawk for $849",
+      "summary": "Best Buy bundle gets you started on a powerful new gaming PC for $849",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/save-usd456-on-a-new-pc-build-with-32gb-of-memory-with-this-bundle-ddr5-6000-ram-amd-ryzen-7-9800x3d-and-msi-mag-b850-tomahawk-for-usd849",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T12:50:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 23, 2026",
+      "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
+      "summary": "Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, potentially reducing DRAM and NAND pricing in 2027.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T12:30:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Windows Central",
+      "date": "Dec 23, 2026",
+      "title": "Start building a new gaming PC with this component bundle on sale for under $850",
+      "summary": "Best Buy's latest Deal of the Day is a special one for PC tinkerers, as the AMD Ryzen 7 9800X3D CPU is currently on sale with a bundle containing 32GB RAM and a compatible motherboard for one day only",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.windowscentral.com/hardware/components/best-buys-one-day-deal-pairs-the-ryzen-7-9800x3d-with-32gb-ram-and-a-b850-board-for-35-percent-off",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T12:20:05.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "The Verge",
+      "date": "Dec 23, 2026",
+      "title": "No human in the loop",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T12:00:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 23, 2026",
+      "title": "Open-source DisplayLink driver dev challenges Synaptics' patents after $25,000/week legal threat — spends own money to challenge two DisplayLink patents at the UK IPO",
+      "summary": "Open-source driver dev Mike Lothian ran afoul of Synaptics' legal team when he sought help troubleshooting bugs in his code. Now, he's asking the UK's Intellectual Property Office to consider the validity of the patents central to Synaptics' argument.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/open-source-displaylink-driver-dev-challenges-synaptics-patents-after-usd25-000-week-legal-threat-spends-own-money-to-challenge-two-displaylink-patents-at-the-uk-ipo",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T12:00:00.000Z"
     },
     {
       "topic": "GitHub watch",
       "source": "GitHub Releases",
       "date": "Dec 23, 2026",
-      "title": "colonelpanic8/freefall released v0.16.0",
-      "summary": "## What's Changed * Report Skydive usage limits before the session startup timeout by @NN1985 in https://github.com/colonelpanic8/freefall/pull/108 * Dismiss one Windows annotation from the overlay by @moongomon in https://github.com/colonelpanic8/freefall/pull/100 * Fix black corners on the Windows control bar by @moongomon in…",
+      "title": "colonelpanic8/freefall released v0.18.0",
+      "summary": "## What's Changed * Give Skydive platform-specific device instructions by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/119 * feat(android): control an LG webOS TV from the phone by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/118 * Add a continuous planning mode by @colonelpanic8 in…",
       "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.16.0",
+      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.18.0",
       "categories": [
-        "github",
-        "windows"
+        "github"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-23T08:25:29.000Z"
+      "publishedAt": "2026-12-23T11:53:29.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "Tom’s Hardware",
+      "date": "Dec 23, 2026",
+      "title": "ChatGPT Astra decodes handwriting from audio recording of a person writing — model builds its own audio decoder and nails an unfamiliar writer's sentence",
+      "summary": "While 65% might sound low, it's still a feat to guess what someone wrote just by listening to their pen strokes.",
+      "relevance": "Compare the model size and runtime requirements with your 8 GB laptop GPU before downloading.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T11:00:00.000Z"
     },
     {
       "topic": "AI models",
@@ -106,34 +302,6 @@
       "publishedAt": "2026-12-22T16:25:28.000Z"
     },
     {
-      "topic": "Windows & tools",
-      "source": "The Register",
-      "date": "Dec 22, 2026",
-      "title": "Microsoft summons the ghost of Windows XP to close out 2026",
-      "summary": "Bliss, bloom ... or just boom, as far as Windows is concerned",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-22T16:05:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "The Register",
-      "date": "Dec 22, 2026",
-      "title": "Why and how <span data-lab-italic_desktop=\"italic\" class=\"italic m-italic\">The Register</span> created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
-      "summary": "Meet Rambler Bench",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-22T15:00:00.000Z"
-    },
-    {
       "topic": "Laptop & GPU",
       "source": "Tom’s Hardware",
       "date": "Dec 22, 2026",
@@ -146,20 +314,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-22T14:42:21.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "The Register",
-      "date": "Dec 22, 2026",
-      "title": "Italy probes Google and Microsoft over moving subscription goalposts",
-      "summary": "Watchdog wonders whether punters are getting the AI and gaming goodies they paid for",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-22T14:16:13.000Z"
     },
     {
       "topic": "Laptop & GPU",
@@ -188,160 +342,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-22T13:47:40.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 22, 2026",
-      "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims",
-      "summary": "Shipments of custom AI accelerators from hyperscalers set to surpass shipments of AI GPUs from AMD and Nvidia in 2027, according to DigiTimes Research.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-22T13:40:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "MIT Technology Review",
-      "date": "Dec 22, 2026",
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is…",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-22T13:10:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 22, 2026",
-      "title": "Score a $300 saving on this all-white RTX 5060 gaming PC with 32GB DDR5, now $1,699",
-      "summary": "You can save $300 on this RTX 5060 gaming PC from Newegg's ABS brand, with an exclusive Intel CPU, 32GB DDR5 and a 1TB SSD for $1,699.99.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-usd300-saving-on-this-all-white-rtx-5060-gaming-pc-with-32gb-ddr5-now-usd1-699-liquid-cooled-abs-rig-ships-with-an-exclusive-20-core-intel-cpu-and-a-1tb-ssd",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-22T11:45:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "The Register",
-      "date": "Dec 22, 2026",
-      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-      "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-22T11:26:00.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "The Register",
-      "date": "Dec 22, 2026",
-      "title": "Open source is a big advantage for vuln detection, PostgreSQL core team member says",
-      "summary": "The 'more eyes on the code' idea is amplified with LLMs",
-      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-22T10:34:00.000Z"
-    },
-    {
-      "topic": "Local AI",
-      "source": "The Register",
-      "date": "Dec 22, 2026",
-      "title": "The missing middle of AI infrastructure",
-      "summary": "PARTNER CONTENT: Enterprises have reasons to bring inference in-house. Finding somewhere to run it - and someone to look after it - is another matter.",
-      "relevance": "Worth checking for local-model work, but confirm quantization, VRAM, RAM, and runtime support for your laptop.",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
-      "categories": [
-        "local"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-22T09:00:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "TechCrunch",
-      "date": "Dec 21, 2026",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-21T21:55:48.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "TechCrunch",
-      "date": "Dec 21, 2026",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "relevance": "Compare the model size and runtime requirements with your 8 GB laptop GPU before downloading.",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-21T21:35:40.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "The Register",
-      "date": "Dec 21, 2026",
-      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
-      "summary": "The model is the problem and the solution",
-      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
-      "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-21T21:18:51.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "Tom’s Hardware",
-      "date": "Dec 21, 2026",
-      "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'",
-      "summary": "OpenAI's new Voyager program unlocks the GPT-Ada AI model for select partners, which has applications in chip design, game development, robotics, and more.",
-      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-21T20:00:00.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "TechCrunch",
-      "date": "Dec 21, 2026",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "summary": "Pricing will remain the same for both models.",
-      "relevance": "Compare the model size and runtime requirements with your 8 GB laptop GPU before downloading.",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-21T19:30:00.000Z"
     }
   ]
 }
