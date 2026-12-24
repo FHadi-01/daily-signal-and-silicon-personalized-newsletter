@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:55:44.715Z",
+  "generatedAt": "2026-12-24T02:35:32.114Z",
   "stories": [
     {
       "topic": "GitHub watch",
@@ -15,7 +15,37 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-23T21:49:10.000Z"
+      "publishedAt": "2026-12-24T02:31:34.000Z"
+    },
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub Releases",
+      "date": "Dec 23, 2026",
+      "title": "walidboulanouar/freefall released Freefall v0.3.1",
+      "summary": "Freefall 0.3.1 is a fix release for 0.3.0. On-device speech downloads again, a wrong model setting on Windows says what is wrong instead of `bad_event`, Linux gets a stop that works on every desktop, and Freefall asks before it sends the same message twice. Website: https://freefall.run ## Download and install **macOS 14 or later (Apple silicon):…",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.1",
+      "categories": [
+        "github",
+        "models",
+        "local"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-23T22:40:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "TechCrunch",
+      "date": "Dec 23, 2026",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T22:19:38.000Z"
     },
     {
       "topic": "Laptop & GPU",
@@ -315,34 +345,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-22T16:25:28.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "The Register",
-      "date": "Dec 22, 2026",
-      "title": "Microsoft summons the ghost of Windows XP to close out 2026",
-      "summary": "Bliss, bloom ... or just boom, as far as Windows is concerned",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-22T16:05:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "The Register",
-      "date": "Dec 22, 2026",
-      "title": "Why and how <span data-lab-italic_desktop=\"italic\" class=\"italic m-italic\">The Register</span> created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
-      "summary": "Meet Rambler Bench",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-22T15:00:00.000Z"
     }
   ]
 }
