@@ -1,6 +1,93 @@
 {
-  "generatedAt": "2026-12-24T17:17:23.189Z",
+  "generatedAt": "2026-12-24T22:50:17.753Z",
   "stories": [
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub",
+      "date": "Dec 24, 2026",
+      "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
+      "summary": "LLM inference in C/C++",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "categories": [
+        "github",
+        "models",
+        "local"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-24T22:08:23.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 24, 2026",
+      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+      "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 24, 2026",
+      "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
+      "summary": "A Redditor repasting a second-hand MSI GeForce GTX 1650 Ventus found double-sided tape on the card’s VRAM.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-24T20:30:00.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "The Verge",
+      "date": "Dec 24, 2026",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "topic": "Local AI",
+      "source": "Windows Central",
+      "date": "Dec 24, 2026",
+      "title": "Qualcomm Adreno driver fixes Snapdragon X2 local AI slowdown (driver 2026.12.1)",
+      "summary": "Qualcomm released updated Adreno graphics drivers for Snapdragon PCs, addressing local AI slowdowns and issues in several games. Daniel explains the findings, ongoing anti-cheat limitations, and more.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.windowscentral.com/hardware/qualcomm/snapdragon-x2-pcs-just-got-a-critical-driver-update-that-fixes-a-major-local-ai-slowdown-with-gaming-improvements-too",
+      "categories": [
+        "local",
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-24T17:30:09.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "The Register",
+      "date": "Dec 24, 2026",
+      "title": "Apply mitigations now for this unpatched Windows SMB bug",
+      "summary": "Publicly disclosed, but no known exploitation - yet",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-24T16:48:25.000Z"
+    },
     {
       "topic": "Laptop & GPU",
       "source": "Tom’s Hardware",
@@ -202,6 +289,22 @@
       "publishedAt": "2026-12-24T10:50:37.000Z"
     },
     {
+      "topic": "GitHub watch",
+      "source": "GitHub Releases",
+      "date": "Dec 23, 2026",
+      "title": "walidboulanouar/freefall released Freefall v0.3.1",
+      "summary": "Freefall 0.3.1 is a fix release for 0.3.0. On-device speech downloads again, a wrong model setting on Windows says what is wrong instead of `bad_event`, Linux gets a stop that works on every desktop, and Freefall asks before it sends the same message twice. Website: https://freefall.run ## Download and install **macOS 14 or later (Apple silicon):…",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.1",
+      "categories": [
+        "github",
+        "models",
+        "local"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-23T22:40:00.000Z"
+    },
+    {
       "topic": "AI models",
       "source": "TechCrunch",
       "date": "Dec 23, 2026",
@@ -230,118 +333,18 @@
       "publishedAt": "2026-12-23T21:09:22.000Z"
     },
     {
-      "topic": "Laptop & GPU",
-      "source": "The Register",
+      "topic": "GitHub watch",
+      "source": "GitHub Releases",
       "date": "Dec 23, 2026",
-      "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
-      "summary": "If he is ever 'hit by a bus' or perhaps finds himself in hot water with Congress, the aim is to keep the chipmaker running",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
+      "title": "colonelpanic8/freefall released v0.18.1",
+      "summary": "## What's Changed * fix(android): polish LG TV sessions after testing on a real TV by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/120 **Full Changelog**: https://github.com/colonelpanic8/freefall/compare/v0.18.0...v0.18.1",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.18.1",
       "categories": [
-        "laptop",
-        "windows"
+        "github"
       ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-23T18:29:19.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "The Register",
-      "date": "Dec 23, 2026",
-      "title": "Train schedule board derails to demand an update",
-      "summary": "Wellington Station's old system was 'unreliable with little resilience,' so how about using Windows?",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-23T17:20:09.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 23, 2026",
-      "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot",
-      "summary": "A bug in the Nvidia App’s overlay reportedly makes it re-index a user’s whole capture gallery after a single screenshot.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
-      "categories": [
-        "laptop",
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-23T17:00:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 23, 2026",
-      "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
-      "summary": "An investigation of publicly available documents reveals that Chinese companies ordered millions of dollars' worth of Nvidia AI chips from 2023 to 2026.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-23T16:40:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 23, 2026",
-      "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
-      "summary": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-23T15:00:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 23, 2026",
-      "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
-      "summary": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-23T14:30:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 23, 2026",
-      "title": "Latest SteamOS preview makes Nvidia GPUs workable at last",
-      "summary": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds. It's a meaningful step toward the out-of-the-box Team Green support Valve promised earlier this year. There's just one catch: installing SteamOS on an Nvidia machine is an awkward and not entirely…",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-23T13:18:13.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "MIT Technology Review",
-      "date": "Dec 23, 2026",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-23T13:10:00.000Z"
+      "sourceType": "github",
+      "publishedAt": "2026-12-23T19:56:45.000Z"
     }
   ]
 }
