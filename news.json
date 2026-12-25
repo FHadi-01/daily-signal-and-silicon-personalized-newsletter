@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:50:17.753Z",
+  "generatedAt": "2026-12-25T03:03:28.379Z",
   "stories": [
     {
       "topic": "GitHub watch",
@@ -15,7 +15,7 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-24T22:08:23.000Z"
+      "publishedAt": "2026-12-25T00:10:44.000Z"
     },
     {
       "topic": "Laptop & GPU",
@@ -292,6 +292,22 @@
       "topic": "GitHub watch",
       "source": "GitHub Releases",
       "date": "Dec 23, 2026",
+      "title": "ollama/ollama released v0.40.26",
+      "summary": "## What's Changed * More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) * Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855) * Faster streaming of long responses through the OpenAI-compatible Responses API (#20733) * `/v1/chat/completions` no…",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "categories": [
+        "github",
+        "models",
+        "local"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-24T04:43:37.000Z"
+    },
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub Releases",
+      "date": "Dec 23, 2026",
       "title": "walidboulanouar/freefall released Freefall v0.3.1",
       "summary": "Freefall 0.3.1 is a fix release for 0.3.0. On-device speech downloads again, a wrong model setting on Windows says what is wrong instead of `bad_event`, Linux gets a stop that works on every desktop, and Freefall asks before it sends the same message twice. Website: https://freefall.run ## Download and install **macOS 14 or later (Apple silicon):…",
       "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
@@ -331,20 +347,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-23T21:09:22.000Z"
-    },
-    {
-      "topic": "GitHub watch",
-      "source": "GitHub Releases",
-      "date": "Dec 23, 2026",
-      "title": "colonelpanic8/freefall released v0.18.1",
-      "summary": "## What's Changed * fix(android): polish LG TV sessions after testing on a real TV by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/120 **Full Changelog**: https://github.com/colonelpanic8/freefall/compare/v0.18.0...v0.18.1",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.18.1",
-      "categories": [
-        "github"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-23T19:56:45.000Z"
     }
   ]
 }
