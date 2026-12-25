@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:42:54.144Z",
+  "generatedAt": "2026-12-25T22:49:55.106Z",
   "stories": [
     {
       "topic": "Windows & tools",
@@ -14,22 +14,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-25T17:00:00.000Z"
-    },
-    {
-      "topic": "GitHub watch",
-      "source": "GitHub",
-      "date": "Dec 25, 2026",
-      "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
-      "summary": "LLM inference in C/C++",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "categories": [
-        "github",
-        "models",
-        "local"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-25T15:43:56.000Z"
     },
     {
       "topic": "AI models",
@@ -159,20 +143,6 @@
       "publishedAt": "2026-12-24T17:30:09.000Z"
     },
     {
-      "topic": "Windows & tools",
-      "source": "The Register",
-      "date": "Dec 24, 2026",
-      "title": "Apply mitigations now for this unpatched Windows SMB bug",
-      "summary": "Publicly disclosed, but no known exploitation - yet",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T16:48:25.000Z"
-    },
-    {
       "topic": "Laptop & GPU",
       "source": "Tom’s Hardware",
       "date": "Dec 24, 2026",
@@ -232,20 +202,6 @@
     },
     {
       "topic": "Windows & tools",
-      "source": "The Register",
-      "date": "Dec 24, 2026",
-      "title": "BSOD calls timeout on basketball machine",
-      "summary": "No, Microsoft, that's not the net we're talking about",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T14:39:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
       "source": "Windows Central",
       "date": "Dec 24, 2026",
       "title": "Meet Scarlett, the free Windows gaming launcher with Xbox-style Quick Resume",
@@ -271,20 +227,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-24T13:50:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "The Register",
-      "date": "Dec 24, 2026",
-      "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
-      "summary": "New Year's Resolution: I will test more stuff before deploying to production",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T13:18:16.000Z"
     },
     {
       "topic": "AI models",
@@ -343,6 +285,63 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-24T12:00:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 24, 2026",
+      "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap",
+      "summary": "A new smuggling method has emerged, with Nvidia servers making their way to China.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-24T11:00:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "TechCrunch",
+      "date": "Dec 23, 2026",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T22:19:38.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 23, 2026",
+      "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot",
+      "summary": "A bug in the Nvidia App’s overlay reportedly makes it re-index a user’s whole capture gallery after a single screenshot.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+      "categories": [
+        "laptop",
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T17:00:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 23, 2026",
+      "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+      "summary": "An investigation of publicly available documents reveals that Chinese companies ordered millions of dollars' worth of Nvidia AI chips from 2023 to 2026.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-23T16:40:00.000Z"
     }
   ]
 }
