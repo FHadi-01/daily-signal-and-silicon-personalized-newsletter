@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T02:57:22.784Z",
+  "generatedAt": "2026-12-26T09:52:02.820Z",
   "stories": [
     {
       "topic": "GitHub watch",
       "source": "GitHub",
-      "date": "Dec 25, 2026",
+      "date": "Dec 26, 2026",
       "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
       "summary": "LLM inference in C/C++",
       "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
@@ -15,7 +15,7 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-26T02:20:32.000Z"
+      "publishedAt": "2026-12-26T09:27:03.000Z"
     },
     {
       "topic": "Windows & tools",
