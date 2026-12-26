@@ -1,6 +1,79 @@
 {
-  "generatedAt": "2026-12-26T16:20:24.172Z",
+  "generatedAt": "2026-12-26T20:50:57.764Z",
   "stories": [
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub",
+      "date": "Dec 26, 2026",
+      "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
+      "summary": "LLM inference in C/C++",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "categories": [
+        "github",
+        "models",
+        "local"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-26T20:41:40.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 26, 2026",
+      "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC – complete liquid-cooled Micro-ATX rig with 32GB DDR5, 1TB SSD and 20-Core Intel Core Ultra 7 260K",
+      "summary": "Save $400 and skip the hassle of building your own PC with the prebuilt ABS Kaze II Mini Aqua gaming PC. Snag 260K, 32GB of RAM, 1TB M.2 SSD, and RTX 5060 Ti 16GB",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-26T20:00:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 26, 2026",
+      "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
+      "summary": "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-26T17:30:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "Windows Central",
+      "date": "Dec 26, 2026",
+      "title": "A handheld really can be a do-it-all PC, even when it comes to local AI",
+      "summary": "Seeing someone running a fairly hefty local AI model on a Lenovo Legion Go S is a reminder that your handheld gaming PC can be for so much more than games.",
+      "relevance": "Worth checking for local-model work, but confirm quantization, VRAM, RAM, and runtime support for your laptop.",
+      "url": "https://www.windowscentral.com/hardware/handheld-gaming-pc/your-gaming-handheld-pc-makes-a-great-local-ai-box",
+      "categories": [
+        "models",
+        "local"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-26T17:00:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 26, 2026",
+      "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount",
+      "summary": "Missed the Black Friday/Cyber Monday deals? Save $184 and get a 3-item combo for only $1,004, including a Ryzen 7 7800X3D, 32GB of DDR5-6000 RAM, and an Asus X870E motherboard.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-26T16:30:00.000Z"
+    },
     {
       "topic": "Windows & tools",
       "source": "Windows Central",
@@ -128,22 +201,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-26T11:50:00.000Z"
-    },
-    {
-      "topic": "GitHub watch",
-      "source": "GitHub",
-      "date": "Dec 26, 2026",
-      "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
-      "summary": "LLM inference in C/C++",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "categories": [
-        "github",
-        "models",
-        "local"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-26T09:27:03.000Z"
     },
     {
       "topic": "Windows & tools",
@@ -285,64 +342,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-24T17:30:09.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "The Register",
-      "date": "Dec 24, 2026",
-      "title": "Apply mitigations now for this unpatched Windows SMB bug",
-      "summary": "Publicly disclosed, but no known exploitation - yet",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T16:48:25.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 24, 2026",
-      "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
-      "summary": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11. In early tests, the driver shows significant improvements in SSD performance and lower CPU usage.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-      "categories": [
-        "laptop",
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T16:43:48.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "Windows Central",
-      "date": "Dec 24, 2026",
-      "title": "The xllama project turns an Xbox Series X|S console into a local AI server",
-      "summary": "Your Xbox console likely isn't the first thing you'd look to if you wanted to experiment with local AI, but xllama proves it's possible.",
-      "relevance": "Worth checking for local-model work, but confirm quantization, VRAM, RAM, and runtime support for your laptop.",
-      "url": "https://www.windowscentral.com/gaming/xbox/this-open-source-project-turns-an-xbox-series-x-s-console-into-a-local-ai-server-with-fascinating-results",
-      "categories": [
-        "models",
-        "local"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T16:42:42.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "TechCrunch",
-      "date": "Dec 24, 2026",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T15:00:00.000Z"
     }
   ]
 }
