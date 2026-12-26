@@ -1,6 +1,134 @@
 {
-  "generatedAt": "2026-12-26T09:52:02.820Z",
+  "generatedAt": "2026-12-26T16:20:24.172Z",
   "stories": [
+    {
+      "topic": "Windows & tools",
+      "source": "Windows Central",
+      "date": "Dec 26, 2026",
+      "title": "6 Windows 11 settings I changed in 2026",
+      "summary": "Mauro explores six Windows 11 settings he changed following Microsoft's 2026 updates, including Start menu customization, File Explorer's context menu, Taskbar positioning, Administrator Protection, and the redesigned Run dialog. He also explains why he now pauses Windows updates before installing them.",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.windowscentral.com/6-windows-11-settings-changed-2026",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-26T15:18:37.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 26, 2026",
+      "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command",
+      "summary": "A duo of open-source tools, called Project Malum and Pectin, can install and run macOS 27.2.1 directly on a Raspberry Pi 5, Compute Module 5 (IO Board), or Pi 500+ through kernelcache translation and a custom Metal graphics driver.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-26T14:30:00.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "Windows Central",
+      "date": "Dec 26, 2026",
+      "title": "Discuss: Is Windows 11 better than ever for PC gamers?",
+      "summary": "2026 was a big year for Microsoft's Windows 11 PC gaming push, and personally, I don't think the platform has ever felt better. There's still room to improve, of course, and we'd love to hear what our readers think as we head into 2027.",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/windows-11-pc-gaming-improvements-2026-discussion",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-26T14:00:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "Tom’s Hardware",
+      "date": "Dec 26, 2026",
+      "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+      "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+      "categories": [
+        "models",
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-26T14:00:00.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "Windows Central",
+      "date": "Dec 26, 2026",
+      "title": "2027 is looking stacked for Xbox — here are the 12 games at the top of our wishlist",
+      "summary": "With 2027 shaping up to be a massive year for Xbox, the Windows Central team rounds up the 12 games we're most excited to play",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.windowscentral.com/gaming/xbox/our-12-most-anticipated-xbox-games-of-2027-release-dates-trailers-and-what-were-excited-for",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-26T13:25:06.000Z"
+    },
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub Releases",
+      "date": "Dec 26, 2026",
+      "title": "walidboulanouar/freefall released Freefall v0.3.2",
+      "summary": "Freefall 0.3.2 is a safety fix release for 0.3.1. A confirmation was missing on some actions and is now fixed, and Freefall now asks first in a few more places. Nothing else changes. Website: https://freefall.run ## Download and install **macOS 14 or later (Apple silicon): `Freefall-macOS.dmg`.** One download with everything inside: the app and its…",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.2",
+      "categories": [
+        "github"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-26T12:23:46.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "Tom’s Hardware",
+      "date": "Dec 26, 2026",
+      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’",
+      "summary": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+      "categories": [
+        "models",
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-26T12:15:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "The Verge",
+      "date": "Dec 26, 2026",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-26T12:00:00.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "Tom’s Hardware",
+      "date": "Dec 26, 2026",
+      "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod",
+      "summary": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desktop and back again, on a real boot log.'",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-26T11:50:00.000Z"
+    },
     {
       "topic": "GitHub watch",
       "source": "GitHub",
@@ -215,134 +343,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-24T15:00:00.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "Tom’s Hardware",
-      "date": "Dec 24, 2026",
-      "title": "Grab Apple's MacBook Air with M5 at $300 off",
-      "summary": "Apple's M5-powered MacBook Air lineup gets a Christmas discount, with the base 13-inch model dropping to $999 and the larger 15-inch version starting at $1,199.",
-      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
-      "url": "https://www.tomshardware.com/laptops/macbooks/grab-apples-macbook-air-with-m5-at-usd300-off-best-buy-discounts-every-13-inch-and-15-inch-configuration-for-christmas",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T14:49:45.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "The Register",
-      "date": "Dec 24, 2026",
-      "title": "BSOD calls timeout on basketball machine",
-      "summary": "No, Microsoft, that's not the net we're talking about",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T14:39:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "Windows Central",
-      "date": "Dec 24, 2026",
-      "title": "Meet Scarlett, the free Windows gaming launcher with Xbox-style Quick Resume",
-      "summary": "Scarlett is a new free, open-source gaming launcher for Windows handhelds, offering Quick Resume, enhanced sleep and hibernate features, and a unified library for Steam, Xbox, Epic Games, GOG, and emulated games. Still in early preview, it could become a promising alternative to the Xbox app and existing launchers like Winhanced.",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.windowscentral.com/gaming/pc-gaming/this-free-windows-gaming-launcher-brings-xbox-style-quick-resume-to-pc-handhelds-and-its-just-getting-started",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T14:24:09.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 24, 2026",
-      "title": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations",
-      "summary": "Developer shares AI-assisted patches for the GCC compiler that can provide an impressive processing performance boost for AMD’s decade+ old Bulldozer family CPUs.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T13:50:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "The Register",
-      "date": "Dec 24, 2026",
-      "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
-      "summary": "New Year's Resolution: I will test more stuff before deploying to production",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T13:18:16.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "The Verge",
-      "date": "Dec 24, 2026",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which…",
-      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T13:08:03.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "Tom’s Hardware",
-      "date": "Dec 24, 2026",
-      "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average",
-      "summary": "Epoch AI finds open models that fit on a 48GB MacBook Pro matched frontier AI an average of 11.2 months later.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
-      "categories": [
-        "models",
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T13:00:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 24, 2026",
-      "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US",
-      "summary": "Although we haven't seen evidence of this happening, it's still not impossible for a Chinese AI company to use multiple techniques to use AI compute in American data centers.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T12:30:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Windows Central",
-      "date": "Dec 24, 2026",
-      "title": "The PS5 now runs Windows 11 natively with AMD and DualSense support",
-      "summary": "Running Windows 11 natively on the PlayStation 5 is now possible thanks to PSWloader, a free GitHub project. It's not quite perfect, but for a personal project, it's rather impressive. Here's what you need to know.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.windowscentral.com/microsoft/windows-11/windows-11-ps5-pswloader-github-pc-gaming",
-      "categories": [
-        "laptop",
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T12:00:00.000Z"
     }
   ]
 }
