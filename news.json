@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T20:50:57.764Z",
+  "generatedAt": "2026-12-27T00:42:24.719Z",
   "stories": [
     {
       "topic": "GitHub watch",
@@ -15,7 +15,21 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-26T20:41:40.000Z"
+      "publishedAt": "2026-12-26T23:35:02.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "Windows Central",
+      "date": "Dec 26, 2026",
+      "title": "Microsoft pays tribute to Windows XP wallpaper with modern Bliss homage",
+      "summary": "Utilizing frutiger aero design, Microsoft has recreated the iconic Windows XP wallpaper with a modern Windows 11 twist.",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-says-no-ai-was-used-in-recreated-iconic-windows-xp-bliss-wallpaper-for-windows-11-pays-tribute-to-original-photographer-charles-orear",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-26T22:09:51.000Z"
     },
     {
       "topic": "Laptop & GPU",
@@ -327,21 +341,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-24T18:00:00.000Z"
-    },
-    {
-      "topic": "Local AI",
-      "source": "Windows Central",
-      "date": "Dec 24, 2026",
-      "title": "Qualcomm Adreno driver fixes Snapdragon X2 local AI slowdown (driver 2026.12.1)",
-      "summary": "Qualcomm released updated Adreno graphics drivers for Snapdragon PCs, addressing local AI slowdowns and issues in several games. Daniel explains the findings, ongoing anti-cheat limitations, and more.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.windowscentral.com/hardware/qualcomm/snapdragon-x2-pcs-just-got-a-critical-driver-update-that-fixes-a-major-local-ai-slowdown-with-gaming-improvements-too",
-      "categories": [
-        "local",
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T17:30:09.000Z"
     }
   ]
 }
