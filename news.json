@@ -1,6 +1,35 @@
 {
-  "generatedAt": "2026-12-27T07:09:19.875Z",
+  "generatedAt": "2026-12-27T14:30:12.666Z",
   "stories": [
+    {
+      "topic": "Windows & tools",
+      "source": "The Register",
+      "date": "Dec 27, 2026",
+      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-27T14:28:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 27, 2026",
+      "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7 — Vulkan score of 101,048 rivals desktop RTX 4060",
+      "summary": "A Geekbench 7 submission shows Sony's console running Windows 11, with its AMD GPU delivering a Vulkan score just shy of the RTX 4060's average.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+      "categories": [
+        "laptop",
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-27T14:20:00.000Z"
+    },
     {
       "topic": "GitHub watch",
       "source": "GitHub",
@@ -15,7 +44,93 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-27T06:47:56.000Z"
+      "publishedAt": "2026-12-27T14:10:28.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "Tom’s Hardware",
+      "date": "Dec 27, 2026",
+      "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+      "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "categories": [
+        "models",
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-27T14:00:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 27, 2026",
+      "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays",
+      "summary": "The best gaming laptop deals available over the holiday season. Nvidia graphics solutions and a choice of AMD or Intel-based CPUs.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-27T13:00:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "Tom’s Hardware",
+      "date": "Dec 27, 2026",
+      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
+      "summary": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has been tested on FPGAs.",
+      "relevance": "Compare the model size and runtime requirements with your 8 GB laptop GPU before downloading.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-27T12:40:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 27, 2026",
+      "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement",
+      "summary": "WinPOPBit 1.1 patches Windows 11 to boot on AMD’s Athlon 64 and Intel’s Core 2 Duo by emulating CPU instructions they lack.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
+      "categories": [
+        "laptop",
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-27T12:20:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 27, 2026",
+      "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
+      "summary": "Game dev shows off a neural path tracing renderer running a full scene at 60 FPS on an RTX 4070 — studio creating custom game engine with neutral networks for shading",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-27T11:20:00.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "Tom’s Hardware",
+      "date": "Dec 27, 2026",
+      "title": "DOS95 operating system runs vintage DOS, Windows 3.1, and classic Mac applications natively on both old and modern PCs",
+      "summary": "DOS95 operating system runs vintage DOS, Windows, and Mac applications natively on both old and modern PCs — custom kernel and operating system comes with built-in Wine and Executer 2000 needs only a 486DX2 and 32 MB of RAM",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-27T11:00:00.000Z"
     },
     {
       "topic": "GitHub watch",
@@ -50,7 +165,7 @@
       "topic": "Laptop & GPU",
       "source": "Tom’s Hardware",
       "date": "Dec 26, 2026",
-      "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC – complete liquid-cooled Micro-ATX rig with 32GB DDR5, 1TB SSD and 20-Core Intel Core Ultra 7 260K",
+      "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC",
       "summary": "Save $400 and skip the hassle of building your own PC with the prebuilt ABS Kaze II Mini Aqua gaming PC. Snag 260K, 32GB of RAM, 1TB M.2 SSD, and RTX 5060 Ti 16GB",
       "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
       "url": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
@@ -64,7 +179,7 @@
       "topic": "Laptop & GPU",
       "source": "Tom’s Hardware",
       "date": "Dec 26, 2026",
-      "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
+      "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD",
       "summary": "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.",
       "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
       "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
@@ -93,7 +208,7 @@
       "topic": "Laptop & GPU",
       "source": "Tom’s Hardware",
       "date": "Dec 26, 2026",
-      "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount",
+      "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle",
       "summary": "Missed the Black Friday/Cyber Monday deals? Save $184 and get a 3-item combo for only $1,004, including a Ryzen 7 7800X3D, 32GB of DDR5-6000 RAM, and an Asus X870E motherboard.",
       "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
       "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
@@ -230,118 +345,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-26T11:50:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "Windows Central",
-      "date": "Dec 25, 2026",
-      "title": "GameNative adds anti-cheat support and upscaling for Windows games on Android",
-      "summary": "GameNative prerelease adds experimental EasyAntiCheat and BattlEye support for Steam Deck-enabled games on Android, plus FSR and XeSS upscaling.",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.windowscentral.com/hardware/handheld-gaming-pc/windows-games-on-android-just-got-anti-cheat-support",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-25T17:00:00.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "Tom’s Hardware",
-      "date": "Dec 25, 2026",
-      "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code",
-      "summary": "Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,979 parameters of it, into one 2,795-byte QR code.",
-      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-25T13:00:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "The Verge",
-      "date": "Dec 25, 2026",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-25T12:00:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 25, 2026",
-      "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads",
-      "summary": "One Reddit user took apart a used AMD Radeon VII from eBay and found factory plastic film still on its thermal pads.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-25T12:00:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 25, 2026",
-      "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted",
-      "summary": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-25T11:44:57.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "Tom’s Hardware",
-      "date": "Dec 25, 2026",
-      "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator",
-      "summary": "Windows Notepad and Paint now demand a Microsoft 365 subscription in addition to being a signed-in user",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-25T11:30:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 24, 2026",
-      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions",
-      "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T21:30:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 24, 2026",
-      "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips",
-      "summary": "A Redditor repasting a second-hand MSI GeForce GTX 1650 Ventus found double-sided tape on the card’s VRAM.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T20:30:00.000Z"
     }
   ]
 }
