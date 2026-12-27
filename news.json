@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:43:13.888Z",
+  "generatedAt": "2026-12-27T23:48:31.563Z",
   "stories": [
     {
       "topic": "AI models",
@@ -28,6 +28,22 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-27T18:25:00.000Z"
+    },
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub",
+      "date": "Dec 27, 2026",
+      "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
+      "summary": "LLM inference in C/C++",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "categories": [
+        "github",
+        "models",
+        "local"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-27T18:07:39.000Z"
     },
     {
       "topic": "Windows & tools",
@@ -187,6 +203,21 @@
       "publishedAt": "2026-12-27T11:00:00.000Z"
     },
     {
+      "topic": "GitHub watch",
+      "source": "GitHub Releases",
+      "date": "Dec 26, 2026",
+      "title": "colonelpanic8/freefall released v0.19.0",
+      "summary": "Screen sharing on large KDE and GNOME desktops uses less CPU and requests the frame rate you set with `--fps`. On KDE, Freefall can type characters missing from the active keyboard layout. Replies now wrap on a single monitor on KDE, Hyprland and Umbriel. - For **square corners on the floating bar** on Linux or Windows, set `bar_corner_radius = 0` in…",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.19.0",
+      "categories": [
+        "github",
+        "windows"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-27T03:09:48.000Z"
+    },
+    {
       "topic": "Windows & tools",
       "source": "Windows Central",
       "date": "Dec 26, 2026",
@@ -313,35 +344,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-26T14:00:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "Windows Central",
-      "date": "Dec 26, 2026",
-      "title": "2027 is looking stacked for Xbox — here are the 12 games at the top of our wishlist",
-      "summary": "With 2027 shaping up to be a massive year for Xbox, the Windows Central team rounds up the 12 games we're most excited to play",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.windowscentral.com/gaming/xbox/our-12-most-anticipated-xbox-games-of-2027-release-dates-trailers-and-what-were-excited-for",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-26T13:25:06.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "Tom’s Hardware",
-      "date": "Dec 26, 2026",
-      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’",
-      "summary": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
-      "categories": [
-        "models",
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-26T12:15:00.000Z"
     }
   ]
 }
