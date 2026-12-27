@@ -1,6 +1,76 @@
 {
-  "generatedAt": "2026-12-27T14:30:12.666Z",
+  "generatedAt": "2026-12-27T19:43:13.888Z",
   "stories": [
+    {
+      "topic": "AI models",
+      "source": "TechCrunch",
+      "date": "Dec 27, 2026",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-27T19:32:22.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 27, 2026",
+      "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
+      "summary": "MSI's budget-friendly gaming laptop combines a 144 Hz Full HD display, Ryzen 7 processor, and Nvidia RTX 5070 graphics.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-27T18:25:00.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "Tom’s Hardware",
+      "date": "Dec 27, 2026",
+      "title": "Popular torrent site EZTV hijacked with Windows malware",
+      "summary": "Torrent site EZTV has been compromised, with magnet and .torrent links swapped for malicious .zip files carrying a Windows executable. TorrentFreak found 498 of 500 listings affected, including 'Game of Thrones' torrents dating back to 2016.",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-27T16:21:19.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "Tom’s Hardware",
+      "date": "Dec 27, 2026",
+      "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI",
+      "summary": "This is u/wewillmakeitnow's next handheld console project after the PS4 Slim.",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-27T15:00:00.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "Tom’s Hardware",
+      "date": "Dec 27, 2026",
+      "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell",
+      "summary": "The leaked Windows 3.1 source code includes jokes and gossip about Donald Turmp, BillG, Gaben and Elvis.",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-27T14:35:00.000Z"
+    },
     {
       "topic": "Windows & tools",
       "source": "The Register",
@@ -19,7 +89,7 @@
       "topic": "Laptop & GPU",
       "source": "Tom’s Hardware",
       "date": "Dec 27, 2026",
-      "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7 — Vulkan score of 101,048 rivals desktop RTX 4060",
+      "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7",
       "summary": "A Geekbench 7 submission shows Sony's console running Windows 11, with its AMD GPU delivering a Vulkan score just shy of the RTX 4060's average.",
       "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
       "url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
@@ -31,26 +101,10 @@
       "publishedAt": "2026-12-27T14:20:00.000Z"
     },
     {
-      "topic": "GitHub watch",
-      "source": "GitHub",
-      "date": "Dec 27, 2026",
-      "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
-      "summary": "LLM inference in C/C++",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "categories": [
-        "github",
-        "models",
-        "local"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-27T14:10:28.000Z"
-    },
-    {
       "topic": "AI models",
       "source": "Tom’s Hardware",
       "date": "Dec 27, 2026",
-      "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+      "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
       "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
       "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
@@ -131,21 +185,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-27T11:00:00.000Z"
-    },
-    {
-      "topic": "GitHub watch",
-      "source": "GitHub Releases",
-      "date": "Dec 26, 2026",
-      "title": "colonelpanic8/freefall released v0.19.0",
-      "summary": "Screen sharing on large KDE and GNOME desktops uses less CPU and requests the frame rate you set with `--fps`. On KDE, Freefall can type characters missing from the active keyboard layout. Replies now wrap on a single monitor on KDE, Hyprland and Umbriel. - For **square corners on the floating bar** on Linux or Windows, set `bar_corner_radius = 0` in…",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.19.0",
-      "categories": [
-        "github",
-        "windows"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-27T03:09:48.000Z"
     },
     {
       "topic": "Windows & tools",
@@ -290,20 +329,6 @@
       "publishedAt": "2026-12-26T13:25:06.000Z"
     },
     {
-      "topic": "GitHub watch",
-      "source": "GitHub Releases",
-      "date": "Dec 26, 2026",
-      "title": "walidboulanouar/freefall released Freefall v0.3.2",
-      "summary": "Freefall 0.3.2 is a safety fix release for 0.3.1. A confirmation was missing on some actions and is now fixed, and Freefall now asks first in a few more places. Nothing else changes. Website: https://freefall.run ## Download and install **macOS 14 or later (Apple silicon): `Freefall-macOS.dmg`.** One download with everything inside: the app and its…",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.2",
-      "categories": [
-        "github"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-26T12:23:46.000Z"
-    },
-    {
       "topic": "AI models",
       "source": "Tom’s Hardware",
       "date": "Dec 26, 2026",
@@ -317,34 +342,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-26T12:15:00.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "The Verge",
-      "date": "Dec 26, 2026",
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
-      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-26T12:00:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "Tom’s Hardware",
-      "date": "Dec 26, 2026",
-      "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod",
-      "summary": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desktop and back again, on a real boot log.'",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-26T11:50:00.000Z"
     }
   ]
 }
