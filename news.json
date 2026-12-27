@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T00:42:24.719Z",
+  "generatedAt": "2026-12-27T07:09:19.875Z",
   "stories": [
     {
       "topic": "GitHub watch",
       "source": "GitHub",
-      "date": "Dec 26, 2026",
+      "date": "Dec 27, 2026",
       "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
       "summary": "LLM inference in C/C++",
       "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
@@ -15,7 +15,22 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-26T23:35:02.000Z"
+      "publishedAt": "2026-12-27T06:47:56.000Z"
+    },
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub Releases",
+      "date": "Dec 26, 2026",
+      "title": "colonelpanic8/freefall released v0.19.0",
+      "summary": "Screen sharing on large KDE and GNOME desktops uses less CPU and requests the frame rate you set with `--fps`. On KDE, Freefall can type characters missing from the active keyboard layout. Replies now wrap on a single monitor on KDE, Hyprland and Umbriel. - For **square corners on the floating bar** on Linux or Windows, set `bar_corner_radius = 0` in…",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.19.0",
+      "categories": [
+        "github",
+        "windows"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-27T03:09:48.000Z"
     },
     {
       "topic": "Windows & tools",
@@ -327,20 +342,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-24T20:30:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "The Verge",
-      "date": "Dec 24, 2026",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-24T18:00:00.000Z"
     }
   ]
 }
