@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-28T06:18:45.861Z",
+  "generatedAt": "2026-12-28T17:44:26.761Z",
   "stories": [
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 28, 2026",
+      "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain — report cites $100,000 cash payment, perks, and fixer photo",
+      "summary": "Nvidia's Middle Eastern supply chain may have been infiltrated by the Kinahan cartel amid claims that a senior employee has been bribed in exchange for the company's AI chips.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-28T17:35:00.000Z"
+    },
     {
       "topic": "GitHub watch",
       "source": "GitHub",
@@ -15,22 +29,161 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-28T06:06:56.000Z"
+      "publishedAt": "2026-12-28T17:21:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 28, 2026",
+      "title": "Cooler Master MWE Gold 1000 V4 power supply review: Platinum certified, accurately priced",
+      "summary": "Cooler Master scales its fourth-generation MWE Gold up to 1000W, keeping GPU Shield and the compact 140 mm chassis while adding Cybenetics Platinum certification at a sensible price.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/power-supplies/cooler-master-mwe-gold-1000-v4-power-supply-review",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-28T16:00:00.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "Tom’s Hardware",
+      "date": "Dec 28, 2026",
+      "title": "Unreleased Nintendo Switch 2 homebrew said to put PC games on the console",
+      "summary": "Ounce86 is an upcoming homebrew for the Switch 2, making PC games playable using Linux and Windows compatibility layers.",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-28T15:35:12.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 28, 2026",
+      "title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo",
+      "summary": "Real application gains will be smaller, but performance boosts from software upgrades are always welcome, no matter what.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-28T14:50:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 28, 2026",
+      "title": "Ryzen 7 5800X3D budget gaming combo shaves $65 off, with 32GB RAM, Asus TUF Gaming motherboard from Newegg — just $643 buys your way into a solid foundation for an AM4 PC",
+      "summary": "Looking to build on the AM4 platform? This $643 Ryzen 7 5800X3D, DDR4 RAM and Asus motherboard combo is on discount and a great way to get started without emptying your wallet.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/ryzen-7-5800x3d-budget-gaming-combo-shaves-usd65-off-with-32gb-ram-asus-tuf-gaming-motherboard-from-newegg-just-usd643-buys-your-way-into-a-solid-foundation-for-an-am4-pc",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-28T13:56:16.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 28, 2026",
+      "title": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
+      "summary": "Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-28T13:50:00.000Z"
     },
     {
       "topic": "GitHub watch",
       "source": "GitHub Releases",
-      "date": "Dec 27, 2026",
-      "title": "colonelpanic8/freefall released v0.20.0",
-      "summary": "Freefall now typesets equations in replies and labels on Linux and Windows. Inline math such as `\\(x^2\\)` stays in the sentence. Display math such as `\\[E=mc^2\\]` gets its own centered line. Unsupported formulas stay visible as written. Hebrew and Arabic replies align to the right, including replies that begin with a Latin name. On **Android**, Freefall…",
+      "date": "Dec 28, 2026",
+      "title": "colonelpanic8/freefall released v0.20.1",
+      "summary": "**Full Changelog**: https://github.com/colonelpanic8/freefall/compare/v0.20.0...v0.20.1",
       "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.20.0",
+      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.20.1",
       "categories": [
-        "github",
-        "windows"
+        "github"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-28T01:17:48.000Z"
+      "publishedAt": "2026-12-28T13:28:19.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 28, 2026",
+      "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
+      "summary": "Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-28T13:28:14.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "Tom’s Hardware",
+      "date": "Dec 28, 2026",
+      "title": "Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage",
+      "summary": "Windows 11's recent homage to the iconic XP-era Bliss wallpaper wasn't generated with AI. Instead, it was created by a small, passionate team, says Microsoft's VP of Windows design.",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-28T12:10:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 28, 2026",
+      "title": "Chinese GPU maker Moore Threads teases Lushan card with 15X gaming gains, 50X more ray tracing",
+      "summary": "Moore Threads is gearing up to introduce its Lushan graphics card based on the Huagang architecture.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-28T11:50:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 28, 2026",
+      "title": "Portable Commodore 64 \"laptop\" returns with genuine 40-year-old hardware",
+      "summary": "Industrial designer Kevin Noki is rebuilding his custom Portable 64 laptop around original Commodore 64 hardware instead of Raspberry Pi emulation. A new video series outlines the process, including modifications to the original motherboard, a keyboard deep-clean, and sparky power bank mishaps.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-28T11:00:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "The Register",
+      "date": "Dec 28, 2026",
+      "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+      "summary": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-28T08:24:00.000Z"
     },
     {
       "topic": "AI models",
@@ -188,162 +341,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-27T12:20:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 27, 2026",
-      "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
-      "summary": "Game dev shows off a neural path tracing renderer running a full scene at 60 FPS on an RTX 4070 — studio creating custom game engine with neutral networks for shading",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-27T11:20:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "Tom’s Hardware",
-      "date": "Dec 27, 2026",
-      "title": "DOS95 operating system runs vintage DOS, Windows 3.1, and classic Mac applications natively on both old and modern PCs",
-      "summary": "DOS95 operating system runs vintage DOS, Windows, and Mac applications natively on both old and modern PCs — custom kernel and operating system comes with built-in Wine and Executer 2000 needs only a 486DX2 and 32 MB of RAM",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-27T11:00:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "Windows Central",
-      "date": "Dec 26, 2026",
-      "title": "Microsoft pays tribute to Windows XP wallpaper with modern Bliss homage",
-      "summary": "Utilizing frutiger aero design, Microsoft has recreated the iconic Windows XP wallpaper with a modern Windows 11 twist.",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-says-no-ai-was-used-in-recreated-iconic-windows-xp-bliss-wallpaper-for-windows-11-pays-tribute-to-original-photographer-charles-orear",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-26T22:09:51.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 26, 2026",
-      "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC",
-      "summary": "Save $400 and skip the hassle of building your own PC with the prebuilt ABS Kaze II Mini Aqua gaming PC. Snag 260K, 32GB of RAM, 1TB M.2 SSD, and RTX 5060 Ti 16GB",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-26T20:00:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 26, 2026",
-      "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD",
-      "summary": "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-26T17:30:00.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "Windows Central",
-      "date": "Dec 26, 2026",
-      "title": "A handheld really can be a do-it-all PC, even when it comes to local AI",
-      "summary": "Seeing someone running a fairly hefty local AI model on a Lenovo Legion Go S is a reminder that your handheld gaming PC can be for so much more than games.",
-      "relevance": "Worth checking for local-model work, but confirm quantization, VRAM, RAM, and runtime support for your laptop.",
-      "url": "https://www.windowscentral.com/hardware/handheld-gaming-pc/your-gaming-handheld-pc-makes-a-great-local-ai-box",
-      "categories": [
-        "models",
-        "local"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-26T17:00:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 26, 2026",
-      "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle",
-      "summary": "Missed the Black Friday/Cyber Monday deals? Save $184 and get a 3-item combo for only $1,004, including a Ryzen 7 7800X3D, 32GB of DDR5-6000 RAM, and an Asus X870E motherboard.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-26T16:30:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "Windows Central",
-      "date": "Dec 26, 2026",
-      "title": "6 Windows 11 settings I changed in 2026",
-      "summary": "Mauro explores six Windows 11 settings he changed following Microsoft's 2026 updates, including Start menu customization, File Explorer's context menu, Taskbar positioning, Administrator Protection, and the redesigned Run dialog. He also explains why he now pauses Windows updates before installing them.",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.windowscentral.com/6-windows-11-settings-changed-2026",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-26T15:18:37.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 26, 2026",
-      "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command",
-      "summary": "A duo of open-source tools, called Project Malum and Pectin, can install and run macOS 27.2.1 directly on a Raspberry Pi 5, Compute Module 5 (IO Board), or Pi 500+ through kernelcache translation and a custom Metal graphics driver.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-26T14:30:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "Windows Central",
-      "date": "Dec 26, 2026",
-      "title": "Discuss: Is Windows 11 better than ever for PC gamers?",
-      "summary": "2026 was a big year for Microsoft's Windows 11 PC gaming push, and personally, I don't think the platform has ever felt better. There's still room to improve, of course, and we'd love to hear what our readers think as we head into 2027.",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.windowscentral.com/microsoft/windows-11/windows-11-pc-gaming-improvements-2026-discussion",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-26T14:00:00.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "Tom’s Hardware",
-      "date": "Dec 26, 2026",
-      "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
-      "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-      "categories": [
-        "models",
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-26T14:00:00.000Z"
     }
   ]
 }
