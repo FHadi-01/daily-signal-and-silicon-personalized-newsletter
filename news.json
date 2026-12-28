@@ -1,6 +1,37 @@
 {
-  "generatedAt": "2026-12-27T23:48:31.563Z",
+  "generatedAt": "2026-12-28T06:18:45.861Z",
   "stories": [
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub",
+      "date": "Dec 28, 2026",
+      "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
+      "summary": "LLM inference in C/C++",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "categories": [
+        "github",
+        "models",
+        "local"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-28T06:06:56.000Z"
+    },
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub Releases",
+      "date": "Dec 27, 2026",
+      "title": "colonelpanic8/freefall released v0.20.0",
+      "summary": "Freefall now typesets equations in replies and labels on Linux and Windows. Inline math such as `\\(x^2\\)` stays in the sentence. Display math such as `\\[E=mc^2\\]` gets its own centered line. Unsupported formulas stay visible as written. Hebrew and Arabic replies align to the right, including replies that begin with a Latin name. On **Android**, Freefall…",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.20.0",
+      "categories": [
+        "github",
+        "windows"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-28T01:17:48.000Z"
+    },
     {
       "topic": "AI models",
       "source": "TechCrunch",
@@ -28,22 +59,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-27T18:25:00.000Z"
-    },
-    {
-      "topic": "GitHub watch",
-      "source": "GitHub",
-      "date": "Dec 27, 2026",
-      "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
-      "summary": "LLM inference in C/C++",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "categories": [
-        "github",
-        "models",
-        "local"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-27T18:07:39.000Z"
     },
     {
       "topic": "Windows & tools",
@@ -201,21 +216,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-27T11:00:00.000Z"
-    },
-    {
-      "topic": "GitHub watch",
-      "source": "GitHub Releases",
-      "date": "Dec 26, 2026",
-      "title": "colonelpanic8/freefall released v0.19.0",
-      "summary": "Screen sharing on large KDE and GNOME desktops uses less CPU and requests the frame rate you set with `--fps`. On KDE, Freefall can type characters missing from the active keyboard layout. Replies now wrap on a single monitor on KDE, Hyprland and Umbriel. - For **square corners on the floating bar** on Linux or Windows, set `bar_corner_radius = 0` in…",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.19.0",
-      "categories": [
-        "github",
-        "windows"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-27T03:09:48.000Z"
     },
     {
       "topic": "Windows & tools",
