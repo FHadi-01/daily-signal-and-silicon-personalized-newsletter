@@ -13,3 +13,6 @@ Personalized, source-backed technology newsletter for local AI, open models, Win
 
 The page keeps the last verified edition if a source is temporarily unavailable. It does not install software, change laptop settings, or recommend untrusted mirrors.
 
+## License
+
+MIT. See [LICENSE](LICENSE). This covers the code. The headlines and summaries in `news.json` belong to the publications they link to.
