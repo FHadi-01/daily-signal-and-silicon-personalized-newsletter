@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-12-28T17:44:26.761Z",
+  "generatedAt": "2026-12-29T01:50:40.190Z",
   "stories": [
     {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
+      "topic": "GitHub watch",
+      "source": "GitHub Releases",
       "date": "Dec 28, 2026",
-      "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain — report cites $100,000 cash payment, perks, and fixer photo",
-      "summary": "Nvidia's Middle Eastern supply chain may have been infiltrated by the Kinahan cartel amid claims that a senior employee has been bribed in exchange for the company's AI chips.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+      "title": "walidboulanouar/freefall released Freefall v0.4.0",
+      "summary": "Freefall 0.4.0 delivers faster, more reliable execution on macOS, ships Drive mode as the guided first-run default, switches the default planner to GPT-6.1 Terra, and tells you plainly when a task could not finish. On macOS it checks each step right after it runs by default, so fewer runs report done when the task is not done. Sends, deletes, payments,…",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.4.0",
       "categories": [
-        "laptop"
+        "github",
+        "models"
       ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-28T17:35:00.000Z"
+      "sourceType": "github",
+      "publishedAt": "2026-12-29T00:32:13.000Z"
     },
     {
       "topic": "GitHub watch",
@@ -29,7 +30,63 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-28T17:21:00.000Z"
+      "publishedAt": "2026-12-28T23:50:55.000Z"
+    },
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub Releases",
+      "date": "Dec 28, 2026",
+      "title": "colonelpanic8/freefall released v0.20.2",
+      "summary": "## What's Changed * Show the Skydive Plus trial limit when the usage flags lag behind by @NN1985 in https://github.com/colonelpanic8/freefall/pull/138 * docs(android): explain the Play Protect install block by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/140 * fix(android): keep the session running when text has nowhere safe to go by…",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.20.2",
+      "categories": [
+        "github"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-28T22:36:02.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "TechCrunch",
+      "date": "Dec 28, 2026",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-28T21:27:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "TechCrunch",
+      "date": "Dec 28, 2026",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-28T21:24:37.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 28, 2026",
+      "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
+      "summary": "Nvidia's Middle Eastern supply chain may have been infiltrated by the Kinahan cartel amid claims that a senior employee has been bribed in exchange for the company's AI chips.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-28T17:35:00.000Z"
     },
     {
       "topic": "Laptop & GPU",
@@ -100,20 +157,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-28T13:50:00.000Z"
-    },
-    {
-      "topic": "GitHub watch",
-      "source": "GitHub Releases",
-      "date": "Dec 28, 2026",
-      "title": "colonelpanic8/freefall released v0.20.1",
-      "summary": "**Full Changelog**: https://github.com/colonelpanic8/freefall/compare/v0.20.0...v0.20.1",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.20.1",
-      "categories": [
-        "github"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-28T13:28:19.000Z"
     },
     {
       "topic": "Laptop & GPU",
@@ -298,49 +341,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-27T14:00:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 27, 2026",
-      "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays",
-      "summary": "The best gaming laptop deals available over the holiday season. Nvidia graphics solutions and a choice of AMD or Intel-based CPUs.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-27T13:00:00.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "Tom’s Hardware",
-      "date": "Dec 27, 2026",
-      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
-      "summary": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has been tested on FPGAs.",
-      "relevance": "Compare the model size and runtime requirements with your 8 GB laptop GPU before downloading.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-27T12:40:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 27, 2026",
-      "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement",
-      "summary": "WinPOPBit 1.1 patches Windows 11 to boot on AMD’s Athlon 64 and Intel’s Core 2 Duo by emulating CPU instructions they lack.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
-      "categories": [
-        "laptop",
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-27T12:20:00.000Z"
     }
   ]
 }
