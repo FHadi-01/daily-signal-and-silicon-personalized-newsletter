@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-29T01:50:40.190Z",
+  "generatedAt": "2026-12-29T09:29:37.396Z",
   "stories": [
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub",
+      "date": "Dec 29, 2026",
+      "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
+      "summary": "LLM inference in C/C++",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "categories": [
+        "github",
+        "models",
+        "local"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-29T09:10:53.000Z"
+    },
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub Releases",
+      "date": "Dec 29, 2026",
+      "title": "colonelpanic8/freefall released v0.24.1",
+      "summary": "## What's Changed * fix(overlay): let the blocked notice be dismissed by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/151 **Full Changelog**: https://github.com/colonelpanic8/freefall/compare/v0.24.0...v0.24.1",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.24.1",
+      "categories": [
+        "github"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-29T08:45:24.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "The Register",
+      "date": "Dec 28, 2026",
+      "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+      "summary": "How many ineligible services fit on the head of a pin?",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-29T01:28:51.000Z"
+    },
     {
       "topic": "GitHub watch",
       "source": "GitHub Releases",
@@ -15,36 +59,6 @@
       ],
       "sourceType": "github",
       "publishedAt": "2026-12-29T00:32:13.000Z"
-    },
-    {
-      "topic": "GitHub watch",
-      "source": "GitHub",
-      "date": "Dec 28, 2026",
-      "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
-      "summary": "LLM inference in C/C++",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "categories": [
-        "github",
-        "models",
-        "local"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-28T23:50:55.000Z"
-    },
-    {
-      "topic": "GitHub watch",
-      "source": "GitHub Releases",
-      "date": "Dec 28, 2026",
-      "title": "colonelpanic8/freefall released v0.20.2",
-      "summary": "## What's Changed * Show the Skydive Plus trial limit when the usage flags lag behind by @NN1985 in https://github.com/colonelpanic8/freefall/pull/138 * docs(android): explain the Play Protect install block by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/140 * fix(android): keep the session running when text has nowhere safe to go by…",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.20.2",
-      "categories": [
-        "github"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-28T22:36:02.000Z"
     },
     {
       "topic": "AI models",
@@ -326,21 +340,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-27T14:20:00.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "Tom’s Hardware",
-      "date": "Dec 27, 2026",
-      "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
-      "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
-      "categories": [
-        "models",
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-27T14:00:00.000Z"
     }
   ]
 }
