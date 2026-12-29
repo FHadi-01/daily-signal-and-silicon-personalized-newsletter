@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:57:10.429Z",
+  "generatedAt": "2026-12-29T23:32:50.780Z",
   "stories": [
     {
       "topic": "GitHub watch",
@@ -15,7 +15,65 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-29T17:49:48.000Z"
+      "publishedAt": "2026-12-29T23:26:56.000Z"
+    },
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub Releases",
+      "date": "Dec 29, 2026",
+      "title": "colonelpanic8/freefall released v0.24.2",
+      "summary": "## What's Changed * fix(android): make the assistant card small, quiet and out of the way by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/154 **Full Changelog**: https://github.com/colonelpanic8/freefall/compare/v0.24.1...v0.24.2",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.24.2",
+      "categories": [
+        "github"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-29T21:45:38.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 29, 2026",
+      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+      "summary": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's AI GPUs, although he didn't address whether the company is getting other forms of preferential treatment.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-29T20:49:42.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "Tom’s Hardware",
+      "date": "Dec 29, 2026",
+      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
+      "summary": "Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graphics card that promises RTX 5080-class gaming and compute performance alongside a large 96GB memory pool for local AI models.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+      "categories": [
+        "models",
+        "local",
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-29T19:59:46.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "The Register",
+      "date": "Dec 29, 2026",
+      "title": "AI-free Haiku OS seeing lots of AI-related activity",
+      "summary": "Plus it has a whole new family of LLM-assisted forks",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-29T19:58:57.000Z"
     },
     {
       "topic": "Windows & tools",
@@ -91,7 +149,7 @@
       "topic": "Laptop & GPU",
       "source": "Tom’s Hardware",
       "date": "Dec 29, 2026",
-      "title": "LG teases the world's lightest 3.46-pound 17-inch RTX 5060 laptop",
+      "title": "LG teases 3.46-pound, 17-inch RTX 5060 laptop — ‘world’s lightest 17-inch Aerominum laptop with GeForce RTX 5060 graphics’ weighs less than the 14-inch Razer Blade",
       "summary": "The LG gram Pro 17-inch is light for a laptop with discrete graphics, but a few details remain unknown.",
       "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
       "url": "https://www.tomshardware.com/laptops/gaming-laptops/lg-teases-the-worlds-lightest-3-46-pound-17-inch-rtx-5060-laptop-it-weighs-less-than-a-14-inch-razer-blade",
@@ -282,63 +340,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-29T09:48:54.000Z"
-    },
-    {
-      "topic": "GitHub watch",
-      "source": "GitHub Releases",
-      "date": "Dec 29, 2026",
-      "title": "colonelpanic8/freefall released v0.24.1",
-      "summary": "## What's Changed * fix(overlay): let the blocked notice be dismissed by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/151 **Full Changelog**: https://github.com/colonelpanic8/freefall/compare/v0.24.0...v0.24.1",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.24.1",
-      "categories": [
-        "github"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-29T08:45:24.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "The Register",
-      "date": "Dec 28, 2026",
-      "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
-      "summary": "How many ineligible services fit on the head of a pin?",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-29T01:28:51.000Z"
-    },
-    {
-      "topic": "GitHub watch",
-      "source": "GitHub Releases",
-      "date": "Dec 28, 2026",
-      "title": "walidboulanouar/freefall released Freefall v0.4.0",
-      "summary": "Freefall 0.4.0 delivers faster, more reliable execution on macOS, ships Drive mode as the guided first-run default, switches the default planner to GPT-6.1 Terra, and tells you plainly when a task could not finish. On macOS it checks each step right after it runs by default, so fewer runs report done when the task is not done. Sends, deletes, payments,…",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.4.0",
-      "categories": [
-        "github",
-        "models"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-29T00:32:13.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "TechCrunch",
-      "date": "Dec 28, 2026",
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-28T21:27:00.000Z"
     }
   ]
 }
