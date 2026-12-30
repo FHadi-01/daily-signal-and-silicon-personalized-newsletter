@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:14:45.965Z",
+  "generatedAt": "2026-12-30T14:20:51.426Z",
   "stories": [
     {
       "topic": "GitHub watch",
@@ -15,21 +15,149 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-30T05:51:26.000Z"
+      "publishedAt": "2026-12-30T14:20:13.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "The Register",
+      "date": "Dec 30, 2026",
+      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+      "summary": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-30T13:11:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "The Verge",
+      "date": "Dec 30, 2026",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "categories": [
+        "models",
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-30T13:00:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 30, 2026",
+      "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+      "summary": "Scorpion’s Rebar enables Resizable BAR on Nvidia GeForce RTX 20- and GTX 16-series graphics cards from a USB stick, with no BIOS flash required.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-30T13:00:00.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "Tom’s Hardware",
+      "date": "Dec 30, 2026",
+      "title": "Developer brings legacy BIOS back to UEFI-only PCs with open-source tool — ReBIOS lets modern machines boot Windows 98, XP, and other legacy operating systems",
+      "summary": "ReBIOS is a free, open-source tool that allows legacy BIOS booting back from UEFI-only PCs by running SeaBIOS under a minimal hypervisor.",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.tomshardware.com/pc-components/motherboards/developer-brings-legacy-bios-back-to-uefi-only-pcs-with-open-source-tool-rebios-lets-modern-machines-boot-windows-98-xp-and-other-legacy-operating-systems",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-30T12:20:00.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "Windows Central",
+      "date": "Dec 30, 2026",
+      "title": "This is EVERYTHING Microsoft killed in 2026",
+      "summary": "The year is finally over, and it's time to look back at what Microsoft decided wasn't worth carrying into 2027 across Windows and Surface.",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.windowscentral.com/microsoft/this-is-everything-microsoft-killed-in-2026-from-apps-and-services-to-features-and-experiences-across-windows-surface-and-more",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-30T12:00:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Dec 30, 2026",
+      "title": "Modder uses two RTX 5090 cards in 'SLI' to nearly top the 3DMark Fire Strike Extreme leaderboards",
+      "summary": "Modder uses two RTX 5090 cards in \"SLI\" to nearly top the 3D Mark Fire Strike Extreme leaderboards — modded setup leverages a pair of GPUs for a world first",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/modder-uses-two-rtx-5090-cards-in-sli-to-nearly-top-the-3dmark-fire-strike-extreme-leaderboards-modded-setup-leverages-a-pair-of-gpus-for-a-world-first",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-30T12:00:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "Tom’s Hardware",
+      "date": "Dec 30, 2026",
+      "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
+      "summary": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential, but it stopped short of saying that the weights of those models were accessed.",
+      "relevance": "Compare the model size and runtime requirements with your 8 GB laptop GPU before downloading.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-30T11:00:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "Windows Central",
+      "date": "Dec 30, 2026",
+      "title": "Over 200 ASUS laptop models affected by unpatched TouchPad security flaw",
+      "summary": "Laptops that are around a decade old are impacted by a new security exploit that ASUS says will not be patched.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.windowscentral.com/hardware/asus/asus-says-major-security-exploit-has-been-discovered-in-old-touchpad-drivers-that-impacts-over-200-laptop-models-and-the-solution-is-to-stop-using-them",
+      "categories": [
+        "models",
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-30T09:42:34.000Z"
     },
     {
       "topic": "GitHub watch",
       "source": "GitHub Releases",
-      "date": "Dec 29, 2026",
-      "title": "colonelpanic8/freefall released v0.26.0",
-      "summary": "## What's Changed * feat(tray): outline the tray icon while listening for the wake word by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/156 **Full Changelog**: https://github.com/colonelpanic8/freefall/compare/v0.25.0...v0.26.0",
+      "date": "Dec 30, 2026",
+      "title": "colonelpanic8/freefall released v0.27.0",
+      "summary": "## What's Changed * feat(android): Wear OS app with a quick-ask complication, release 0.27.0 by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/157 **Full Changelog**: https://github.com/colonelpanic8/freefall/compare/v0.26.0...v0.27.0",
       "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.26.0",
+      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.27.0",
       "categories": [
         "github"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-30T01:09:18.000Z"
+      "publishedAt": "2026-12-30T09:02:21.000Z"
+    },
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub Releases",
+      "date": "Dec 30, 2026",
+      "title": "walidboulanouar/freefall released Freefall v0.5.0",
+      "summary": "Freefall v0.5.0 shows when you share your whole screen and checks more carefully before reporting success. On six Macs, it completed 380 of 412 runs and reported success incorrectly once. [Download Freefall v0.5.0 from GitHub Releases](https://github.com/walidboulanouar/freefall/releases/tag/v0.5.0) ## Whole-screen sharing and consent Choose **Share…",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.5.0",
+      "categories": [
+        "github"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-30T07:08:53.000Z"
     },
     {
       "topic": "AI models",
@@ -49,7 +177,7 @@
       "topic": "Laptop & GPU",
       "source": "Tom’s Hardware",
       "date": "Dec 29, 2026",
-      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware",
       "summary": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's AI GPUs, although he didn't address whether the company is getting other forms of preferential treatment.",
       "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
       "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
@@ -63,7 +191,7 @@
       "topic": "AI models",
       "source": "Tom’s Hardware",
       "date": "Dec 29, 2026",
-      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
+      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM",
       "summary": "Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graphics card that promises RTX 5080-class gaming and compute performance alongside a large 96GB memory pool for local AI models.",
       "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
       "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
@@ -214,132 +342,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-29T14:33:56.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "Windows Central",
-      "date": "Dec 29, 2026",
-      "title": "WinDroid brings Windows 10 Mobile back on Android",
-      "summary": "WinDroid is a new GitHub project that brings Windows 10 Mobile to ARM64 Android devices, complete with functioning Live Tiles, Cortana, File Explorer, and Microsoft Office apps.",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.windowscentral.com/hardware/windows-phone/windows-phone-is-back-from-the-dead-and-you-can-now-run-it-directly-on-your-android-phone",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-29T14:32:40.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "Windows Central",
-      "date": "Dec 29, 2026",
-      "title": "Halo MCC players raise concerns over possible RCE exploit",
-      "summary": "Halo: The Master Chief Collection players have raised concerns over a potential remote code execution (RCE) vulnerability affecting PC multiplayer. One Reddit user claims that their computer began opening Command Prompt windows and executing commands during a multiplayer match, though the alleged vulnerability remains unverified.",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.windowscentral.com/gaming/halo/halo-mcc-players-are-being-warned-against-playing-multiplayer-on-pc-over-an-alleged-security-vulnerability",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-29T14:27:47.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 29, 2026",
-      "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash",
-      "summary": "Modders are enabling disabled CUDA cores on Nvidia GeForce RTX 40-series GPUs with the free nv-uefi-unlocker tool.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-29T13:00:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 29, 2026",
-      "title": "Asus, Acer, and MSI inventories rocket as they seek to protect themselves from price rises",
-      "summary": "Taiwan’s biggest PC brands have been stockpiling components to ensure they have enough parts to assemble laptops and desktops for the markets they serve. At the same time, the PCs they market are becoming less affordable and are experiencing double-digit sales declines.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/asus-acer-and-msi-inventories-rocket-as-they-seek-to-protect-themselves-from-price-rises-but-consumers-are-losing-interest-in-their-pricey-pcs",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-29T12:42:51.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 29, 2026",
-      "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU",
-      "summary": "Japanese researchers propose HBM-like memory cubes that offer 84GB capacity and 3.1 TB/s bandwidth.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-29T12:30:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 29, 2026",
-      "title": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000",
-      "summary": "RTX 5090 graphics cards bearing Korean warranty stickers have reportedly surfaced in Shenzhen, raising concerns that South Korea could become a major GPU diversion route.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-29T12:00:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 29, 2026",
-      "title": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro",
-      "summary": "Linux-on-Mac project Aurora Silicon says it has achieved significant battery life improvements with a wide range of patches to the drivers included in the package.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-29T11:30:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 29, 2026",
-      "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU",
-      "summary": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the resulting binary runs up to 7.2x slower than expected right now.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-29T11:00:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "MIT Technology Review",
-      "date": "Dec 29, 2026",
-      "title": "Four predictions for cybersecurity in 2027",
-      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan…",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-29T10:00:00.000Z"
     }
   ]
 }
