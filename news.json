@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T23:32:50.780Z",
+  "generatedAt": "2026-12-30T06:14:45.965Z",
   "stories": [
     {
       "topic": "GitHub watch",
       "source": "GitHub",
-      "date": "Dec 29, 2026",
+      "date": "Dec 30, 2026",
       "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
       "summary": "LLM inference in C/C++",
       "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
@@ -15,21 +15,35 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-29T23:26:56.000Z"
+      "publishedAt": "2026-12-30T05:51:26.000Z"
     },
     {
       "topic": "GitHub watch",
       "source": "GitHub Releases",
       "date": "Dec 29, 2026",
-      "title": "colonelpanic8/freefall released v0.24.2",
-      "summary": "## What's Changed * fix(android): make the assistant card small, quiet and out of the way by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/154 **Full Changelog**: https://github.com/colonelpanic8/freefall/compare/v0.24.1...v0.24.2",
+      "title": "colonelpanic8/freefall released v0.26.0",
+      "summary": "## What's Changed * feat(tray): outline the tray icon while listening for the wake word by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/156 **Full Changelog**: https://github.com/colonelpanic8/freefall/compare/v0.25.0...v0.26.0",
       "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.24.2",
+      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.26.0",
       "categories": [
         "github"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-29T21:45:38.000Z"
+      "publishedAt": "2026-12-30T01:09:18.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "The Register",
+      "date": "Dec 29, 2026",
+      "title": "Google cries thief as attacker steals code from two AI models",
+      "summary": "The FBI is reportedly on the case",
+      "relevance": "Compare the model size and runtime requirements with your 8 GB laptop GPU before downloading.",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-29T23:24:30.000Z"
     },
     {
       "topic": "Laptop & GPU",
@@ -326,20 +340,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-29T10:00:00.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "Windows Central",
-      "date": "Dec 29, 2026",
-      "title": "Microsoft admits Windows 11's Photos app was built by AI, guided by humans",
-      "summary": "The new Photos app for Windows 11 was built from the ground up in 8 months, primarily by AI agents guided by Microsoft engineers.",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-details-how-it-rebuilt-the-windows-11-photos-app-using-ai-agents-are-vibecoded-apps-the-future-of-windows",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-29T09:48:54.000Z"
     }
   ]
 }
