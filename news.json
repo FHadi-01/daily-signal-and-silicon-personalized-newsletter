@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:19:40.852Z",
+  "generatedAt": "2026-12-31T02:38:27.268Z",
   "stories": [
     {
       "topic": "GitHub watch",
@@ -15,7 +15,21 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2026-12-30T21:03:53.000Z"
+      "publishedAt": "2026-12-31T02:35:25.000Z"
+    },
+    {
+      "topic": "GitHub watch",
+      "source": "GitHub Releases",
+      "date": "Dec 30, 2026",
+      "title": "colonelpanic8/freefall released v0.27.1",
+      "summary": "## What's Changed * Skip commands after the session ends by @bmethod in https://github.com/colonelpanic8/freefall/pull/159 ## New Contributors * @bmethod made their first contribution in https://github.com/colonelpanic8/freefall/pull/159 **Full Changelog**: https://github.com/colonelpanic8/freefall/compare/v0.27.0...v0.27.1",
+      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
+      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.27.1",
+      "categories": [
+        "github"
+      ],
+      "sourceType": "github",
+      "publishedAt": "2026-12-31T00:05:53.000Z"
     },
     {
       "topic": "Windows & tools",
@@ -258,20 +272,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-30T09:42:34.000Z"
-    },
-    {
-      "topic": "GitHub watch",
-      "source": "GitHub Releases",
-      "date": "Dec 30, 2026",
-      "title": "colonelpanic8/freefall released v0.27.0",
-      "summary": "## What's Changed * feat(android): Wear OS app with a quick-ask complication, release 0.27.0 by @colonelpanic8 in https://github.com/colonelpanic8/freefall/pull/157 **Full Changelog**: https://github.com/colonelpanic8/freefall/compare/v0.26.0...v0.27.0",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.27.0",
-      "categories": [
-        "github"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-30T09:02:21.000Z"
     },
     {
       "topic": "AI models",
