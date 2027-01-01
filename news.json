@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-31T18:41:31.981Z",
+  "generatedAt": "2027-01-01T00:29:08.768Z",
   "stories": [
+    {
+      "topic": "AI models",
+      "source": "Tom’s Hardware",
+      "date": "Dec 31, 2026",
+      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+      "summary": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate mitigation of the most vulnerable algorithms and a rapid transition to…",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-31T19:52:04.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "The Register",
+      "date": "Dec 31, 2026",
+      "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
+      "summary": "Does vinyl still sound better when the music comes from pixels?",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2026-12-31T19:42:50.000Z"
+    },
     {
       "topic": "Windows & tools",
       "source": "Tom’s Hardware",
@@ -313,35 +341,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-30T14:28:47.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "The Register",
-      "date": "Dec 30, 2026",
-      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
-      "summary": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-30T13:11:00.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "The Verge",
-      "date": "Dec 30, 2026",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "categories": [
-        "models",
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-30T13:00:00.000Z"
     }
   ]
 }
