@@ -1,10 +1,39 @@
 {
-  "generatedAt": "2027-01-01T08:12:45.373Z",
+  "generatedAt": "2027-01-01T16:40:09.647Z",
   "stories": [
+    {
+      "topic": "Windows & tools",
+      "source": "Windows Central",
+      "date": "Jan 1, 2027",
+      "title": "Microsoft AI chief's insane predictions for 2027: campaigns for \"AI rights,\" token taxation",
+      "summary": "Microsoft's AI \"CEO\" Mustafa Suleyman offered some juvenile 2027 predictions to cap off the year, with the adolescent fantasy that humans will begin to see AI as conscious in the new year.",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.windowscentral.com/artificial-intelligence/microsoft-ai-chiefs-insane-2027-predictions-political-movements-for-ai-rights-killing-tax-for-the-bottom-50-percent",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2027-01-01T16:25:44.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "Tom’s Hardware",
+      "date": "Jan 1, 2027",
+      "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI — 2027 sets the stage for a fierce battle between open weights and cloud models",
+      "summary": "Anthropic's ongoing privacy firestorm opens up an important question that's embroiled in regulatory red-tape. Is it worth investing in a local AI setup?",
+      "relevance": "Worth checking for local-model work, but confirm quantization, VRAM, RAM, and runtime support for your laptop.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
+      "categories": [
+        "models",
+        "local"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2027-01-01T16:20:00.000Z"
+    },
     {
       "topic": "GitHub watch",
       "source": "GitHub",
-      "date": "Dec 31, 2026",
+      "date": "Jan 1, 2027",
       "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
       "summary": "LLM inference in C/C++",
       "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
@@ -15,7 +44,147 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2027-01-01T03:53:22.000Z"
+      "publishedAt": "2027-01-01T16:13:47.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Jan 1, 2027",
+      "title": "Frore fanless AirJet Mini G3 doubles airflow with its revamped solid-state MEMS design — laptop cooling system consumes 40% less power, packs 2,000 Pa of back pressure into a 2.75mm slab",
+      "summary": "Redesign of MEMS increases net heat dissipation of 3rd Generation AirJet Mini by 107% at the cost of 20% higher power consumption.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2027-01-01T16:00:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Jan 1, 2027",
+      "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims",
+      "summary": "According to Epoch AI's market share estimates, Google's TPUs commanded more than a quarter of AI compute capacity in the middle of 2026, emerging as a key rival to Nvidia's market dominance.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2027-01-01T15:00:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Jan 1, 2027",
+      "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4",
+      "summary": "A sleek Apple MacBook Air M4 has been accelerated to compete with heavyweights like the M5 Ultra Mac Studio using a USB4 eGPU and Jeff Geerling’s Windfall driver.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2027-01-01T14:40:00.000Z"
+    },
+    {
+      "topic": "Windows & tools",
+      "source": "Tom’s Hardware",
+      "date": "Jan 1, 2027",
+      "title": "LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats",
+      "summary": "LibreCodec adds native Windows support for HEVC/HEIC along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs",
+      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
+      "url": "https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs",
+      "categories": [
+        "windows"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2027-01-01T14:20:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Jan 1, 2027",
+      "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs",
+      "summary": "Apex Compute adds Super Resolution and Ray Reconstruction to its free DLSS alternative for Nvidia, AMD, and Intel GPUs.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2027-01-01T14:00:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "The Verge",
+      "date": "Jan 1, 2027",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2027-01-01T13:00:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Jan 1, 2027",
+      "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti",
+      "summary": "A modded GeForce RTX 2080 Ti now packs 22GB of VRAM, beating the GeForce RTX 5080, and matches the GeForce RTX 5060 Ti's 4,608 CUDA cores.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2027-01-01T13:00:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "Tom’s Hardware",
+      "date": "Jan 1, 2027",
+      "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans",
+      "summary": "The copper VC2300 DT-S PC case cools an Intel Core Ultra 7 265K CPU and Nvidia GeForce RTX 5060 GPU without fans for about $2,100.",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
+    },
+    {
+      "topic": "AI models",
+      "source": "Tom’s Hardware",
+      "date": "Jan 1, 2027",
+      "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline",
+      "summary": "CalcLM, a language model under 1MB, runs on a TI-84 Plus CE calculator and writes TI-BASIC programs without a computer or internet.",
+      "relevance": "Compare the model size and runtime requirements with your 8 GB laptop GPU before downloading.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+      "categories": [
+        "models"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2027-01-01T11:40:00.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "The Register",
+      "date": "Jan 1, 2027",
+      "title": "The rise of the alt AI accelerators",
+      "summary": "Nothing like a GPU shortage to focus minds and open pockets",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2027-01-01T09:14:00.000Z"
     },
     {
       "topic": "AI models",
@@ -170,177 +339,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-31T12:44:28.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "Tom’s Hardware",
-      "date": "Dec 31, 2026",
-      "title": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon",
-      "summary": "A software engineer used AI tools to patch a Baseus USB-C hub’s firmware so it works as a Nintendo Switch 2 dock with 4K HDR.",
-      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
-      "url": "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-31T12:20:00.000Z"
-    },
-    {
-      "topic": "Local AI",
-      "source": "The Register",
-      "date": "Dec 31, 2026",
-      "title": "Microsoft Windows woefully behind the times at keeping time",
-      "summary": "Microsoft serves single-source timekeeping to over a billion devices like it was 1992",
-      "relevance": "Worth checking for local-model work, but confirm quantization, VRAM, RAM, and runtime support for your laptop.",
-      "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
-      "categories": [
-        "local",
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-31T11:33:00.000Z"
-    },
-    {
-      "topic": "GitHub watch",
-      "source": "GitHub Releases",
-      "date": "Dec 31, 2026",
-      "title": "colonelpanic8/freefall released v0.28.0",
-      "summary": "## What's Changed * fix(input): click the right spot on rotated Umbriel outputs by @christiantwu in https://github.com/colonelpanic8/freefall/pull/160 * fix(input): open the DMS launcher on Umbriel by @christiantwu in https://github.com/colonelpanic8/freefall/pull/161 * feat(bar): hide the control bar to the tray on Umbriel by @christiantwu in…",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/colonelpanic8/freefall/releases/tag/v0.28.0",
-      "categories": [
-        "github"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-31T08:18:43.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "The Register",
-      "date": "Dec 30, 2026",
-      "title": "Bringing old OSes back to life on modern hardware",
-      "summary": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-30T20:01:59.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 30, 2026",
-      "title": "Early Moore Threads S180 RT performance falls short of its paper potential",
-      "summary": "Moore Threads' brand-new S180 GPU trades blows with the RTX 5080 on paper, but an early performance result from the ray-traced 3DMark Speed Way benchmark puts its RT performance closer to that of the entry-level RTX 5060.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-30T18:15:00.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 30, 2026",
-      "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
-      "summary": "The intersection of chip smuggling and legitimate businesses highlight the complexity that U.S. export controls face.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-30T17:45:00.000Z"
-    },
-    {
-      "topic": "GitHub watch",
-      "source": "GitHub Releases",
-      "date": "Dec 30, 2026",
-      "title": "walidboulanouar/freefall released Freefall v0.6.0",
-      "summary": "Freefall v0.6.0 completed 384 of 412 Mac tasks, four more than v0.5.0. It reported success incorrectly once. On 25 difficult workflows across multiple apps, Freefall completed half the valid runs with the default model and never reported success incorrectly. [Download Freefall v0.6.0 from GitHub…",
-      "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
-      "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.6.0",
-      "categories": [
-        "github",
-        "models"
-      ],
-      "sourceType": "github",
-      "publishedAt": "2026-12-30T17:36:02.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Windows Central",
-      "date": "Dec 30, 2026",
-      "title": "RAM price hikes may slow as CES 2027 shifts toward value",
-      "summary": "TrendForce expects memory price increases to moderate in early 2027, although consumers may not see immediate savings. Ahead of CES, I've seen promising Windows laptops that suggest PC makers are getting more serious about affordable premium hardware, with better displays, competitive processors, and stronger overall value.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.windowscentral.com/hardware/laptops/ram-prices-ces-pcs-value-over-ai",
-      "categories": [
-        "laptop",
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-30T17:34:40.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "Windows Central",
-      "date": "Dec 30, 2026",
-      "title": "Free Xbox Ally X tool brings frame generation to its NPU",
-      "summary": "Ally FrameGen is a free, open-source Windows 11 tool that uses the ROG Xbox Ally X's NPU to generate additional frames. Developer testing showed Death Stranding Director's Cut increasing from 42.1 to 74.9 FPS at 1080p and 13W, although generated frames can introduce latency, and the results await independent verification.",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.windowscentral.com/hardware/handheld-gaming-pc/xbox-ally-x-npu-frame-generation",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-30T15:20:05.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "Tom’s Hardware",
-      "date": "Dec 30, 2026",
-      "title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
-      "summary": "LastKV cuts a test model’s KV cache from 36 GiB to 3.75 GiB at 128K tokens by having its layers share one copy.",
-      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-30T15:08:53.000Z"
-    },
-    {
-      "topic": "Windows & tools",
-      "source": "The Register",
-      "date": "Dec 30, 2026",
-      "title": "Airport departure board has lost the GPS plot",
-      "summary": "Chrome wants Windows services while passengers just want to get away",
-      "relevance": "Relevant to Windows tools and workflows; use the official release or support page before installing.",
-      "url": "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595",
-      "categories": [
-        "windows"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-30T14:40:59.000Z"
-    },
-    {
-      "topic": "AI models",
-      "source": "The Verge",
-      "date": "Dec 30, 2026",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
-      "relevance": "Relevant technology coverage for a local-AI and Windows/NVIDIA workflow.",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "categories": [
-        "models"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-30T14:28:47.000Z"
     }
   ]
 }
