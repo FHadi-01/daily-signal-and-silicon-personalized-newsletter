@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-02T03:26:37.556Z",
+  "generatedAt": "2027-01-02T11:25:44.686Z",
   "stories": [
     {
       "topic": "GitHub watch",
       "source": "GitHub",
-      "date": "Jan 1, 2027",
+      "date": "Jan 2, 2027",
       "title": "ggml-org/llama.cpp is being watched for new releases and major updates",
       "summary": "LLM inference in C/C++",
       "relevance": "Check the owner, operating-system support, model/API requirements, and release notes before running it.",
@@ -15,7 +15,21 @@
         "local"
       ],
       "sourceType": "github",
-      "publishedAt": "2027-01-02T03:10:42.000Z"
+      "publishedAt": "2027-01-02T10:59:46.000Z"
+    },
+    {
+      "topic": "Laptop & GPU",
+      "source": "The Register",
+      "date": "Jan 2, 2027",
+      "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+      "summary": "Megawatt GPU racks need more than a bigger plug so engineers are rethinking how to feed them",
+      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
+      "url": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+      "categories": [
+        "laptop"
+      ],
+      "sourceType": "outlet",
+      "publishedAt": "2027-01-02T10:15:00.000Z"
     },
     {
       "topic": "Laptop & GPU",
@@ -324,20 +338,6 @@
       ],
       "sourceType": "outlet",
       "publishedAt": "2026-12-31T14:09:47.000Z"
-    },
-    {
-      "topic": "Laptop & GPU",
-      "source": "Tom’s Hardware",
-      "date": "Dec 31, 2026",
-      "title": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance",
-      "summary": "Nouveau Linux graphics driver bumps performance to 60% of Nvidia's 620.73 binaries — year-on-year 10% speed bump is welcome news for open-source gamers.",
-      "relevance": "Relevant to your RTX 5070 Laptop and Windows setup; verify driver and VRAM requirements before changing anything.",
-      "url": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
-      "categories": [
-        "laptop"
-      ],
-      "sourceType": "outlet",
-      "publishedAt": "2026-12-31T13:20:00.000Z"
     }
   ]
 }
